@@ -2,19 +2,23 @@ name: Fetch source video
 on:
   workflow_dispatch:
     inputs:
-      url:
-        description: YouTube URL
+      urls:
+        description: One or more YouTube URLs, space separated
         required: true
       tag:
-        description: Release tag to store the file under
+        description: Release tag to store the files under
         required: true
         default: source-1
+      use_cookies:
+        description: Use the YT_COOKIES secret (needed for age-restricted videos)
+        type: boolean
+        default: false
 permissions:
   contents: write
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 180
     steps:
       - name: Install tools
         run: |
@@ -26,9 +30,11 @@ jobs:
       - name: Download (best up to 1080p)
         env:
           YT_COOKIES: ${{ secrets.YT_COOKIES }}
+          USE_COOKIES: ${{ inputs.use_cookies }}
         run: |
+          mkdir -p out
           COOKIE_ARG=""
-          if [ -n "$YT_COOKIES" ]; then
+          if [ "$USE_COOKIES" = "true" ] && [ -n "$YT_COOKIES" ]; then
             python3 - <<'PY'
           import os, re
           raw = os.environ["YT_COOKIES"].replace("\r", "")
@@ -45,14 +51,21 @@ jobs:
           PY
             COOKIE_ARG="--cookies cookies.txt"
           fi
-          yt-dlp -4 --retries 20 --fragment-retries 20 $COOKIE_ARG -f "bv*[height<=1080]+ba/b[height<=1080]" --merge-output-format mp4 \
-            -o source.mp4 "${{ inputs.url }}"
+          yt-dlp -4 --ignore-errors --retries 20 --fragment-retries 20 $COOKIE_ARG \
+            -f "bv*[height<=1080]+ba/b[height<=1080]" --merge-output-format mp4 \
+            -o "out/%(id)s.%(ext)s" ${{ inputs.urls }} || true
           rm -f cookies.txt
-          ls -la source.mp4
-          ffprobe -v error -show_entries format=duration:stream=width,height -of default=nw=1 source.mp4
-      - name: Split into 1.9 GB parts
-        run: split -b 1900M -d source.mp4 source.mp4.part
+          ls -la out
+          for f in out/*.mp4; do echo "$f"; ffprobe -v error -show_entries format=duration:stream=width,height -of default=nw=1 "$f"; done
+          ls out/*.mp4 >/dev/null 2>&1
+      - name: Split files over 1.9 GB
+        run: |
+          cd out
+          for f in *.mp4; do
+            if [ $(stat -c%s "$f") -gt 1990000000 ]; then split -b 1900M -d "$f" "$f.part" && rm "$f"; fi
+          done
+          ls -la
       - name: Store as release assets
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "${{ inputs.tag }}" source.mp4.part* -R "${{ github.repository }}" -t "${{ inputs.tag }}" -n "${{ inputs.url }}"
+        run: gh release create "${{ inputs.tag }}" out/* -R "${{ github.repository }}" -t "${{ inputs.tag }}" -n "${{ inputs.urls }}"
