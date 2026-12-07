@@ -28,7 +28,23 @@ jobs:
           YT_COOKIES: ${{ secrets.YT_COOKIES }}
         run: |
           COOKIE_ARG=""
-          if [ -n "$YT_COOKIES" ]; then printf '%s' "$YT_COOKIES" > cookies.txt; COOKIE_ARG="--cookies cookies.txt"; fi
+          if [ -n "$YT_COOKIES" ]; then
+            python3 - <<'PY'
+          import os, re
+          raw = os.environ["YT_COOKIES"].replace("\r", "")
+          out = ["# Netscape HTTP Cookie File"]
+          for line in raw.split("\n"):
+              line = line.strip()
+              if not line or line.startswith("#"):
+                  continue
+              f = re.split(r"[\t ]+", line)
+              if len(f) >= 7:
+                  out.append("\t".join(f[:6] + [" ".join(f[6:])]))
+          print(f"cookie lines parsed: {len(out) - 1}")
+          open("cookies.txt", "w").write("\n".join(out) + "\n")
+          PY
+            COOKIE_ARG="--cookies cookies.txt"
+          fi
           yt-dlp $COOKIE_ARG -f "bv*[height<=1080]+ba/b[height<=1080]" --merge-output-format mp4 \
             -o source.mp4 "${{ inputs.url }}"
           rm -f cookies.txt
