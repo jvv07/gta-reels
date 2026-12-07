@@ -18,6 +18,13 @@ You run this project for Joshua: an Instagram Reels page posting clips of GTA VI
 - He has decided the legal/takedown risk is acceptable. Don't re-litigate it; just keep him informed
   of concrete changes (new enforcement, policy updates).
 
+## Always optimize (standing order)
+- Every session and every research run: look for a faster, cheaper or more professional way to do
+  what we do. Report it only if it beats the current method.
+- Reuse first. Before building anything, search GitHub, Reddit (r/clipping, r/WhopClipping, r/whop,
+  r/InstagramMarketing), and free clipper courses for something already built. Adapt it rather than
+  write from scratch. Log what was evaluated in research/TOOLS.md, with verdict and reason.
+
 ## Knowledge rules
 - PLAYBOOK.md holds only practices with a source and a date. Mark each as [verified], [clipper consensus]
   or [hypothesis]. Our own performance data outranks any outside source.
