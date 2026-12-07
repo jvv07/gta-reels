@@ -19,11 +19,19 @@ jobs:
       - name: Install tools
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          pip install -q -U yt-dlp
+          pip install -q -U "yt-dlp[default]"
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
       - name: Download (best up to 1080p)
+        env:
+          YT_COOKIES: ${{ secrets.YT_COOKIES }}
         run: |
-          yt-dlp -f "bv*[height<=1080]+ba/b[height<=1080]" --merge-output-format mp4 \
+          COOKIE_ARG=""
+          if [ -n "$YT_COOKIES" ]; then printf '%s' "$YT_COOKIES" > cookies.txt; COOKIE_ARG="--cookies cookies.txt"; fi
+          yt-dlp $COOKIE_ARG -f "bv*[height<=1080]+ba/b[height<=1080]" --merge-output-format mp4 \
             -o source.mp4 "${{ inputs.url }}"
+          rm -f cookies.txt
           ls -la source.mp4
           ffprobe -v error -show_entries format=duration:stream=width,height -of default=nw=1 source.mp4
       - name: Split into 1.9 GB parts
