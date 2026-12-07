@@ -45,7 +45,7 @@ jobs:
           PY
             COOKIE_ARG="--cookies cookies.txt"
           fi
-          yt-dlp $COOKIE_ARG -f "bv*[height<=1080]+ba/b[height<=1080]" --merge-output-format mp4 \
+          yt-dlp -4 --retries 20 --fragment-retries 20 $COOKIE_ARG -f "bv*[height<=1080]+ba/b[height<=1080]" --merge-output-format mp4 \
             -o source.mp4 "${{ inputs.url }}"
           rm -f cookies.txt
           ls -la source.mp4
