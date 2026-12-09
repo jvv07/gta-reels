@@ -39,6 +39,8 @@ Our own numbers override everything here once we have them.
   (Discord, X, YouTube, Microsoft) were about pre-release leaks; Meta not named. Source: torrentfreak 2026-08-23
 
 ## Content
+- Joshua's ranking (2026-12-09): Megamundo telenovela and the commercials/PSAs are the strongest material. Prioritize them in every batch. [owner input]
+- Megamundo needs accurate Spanish (large-v3, language=es, transcribe-ranges.yml) plus hand-written English subs that keep the melodrama; machine-literal translation kills the jokes. [verified in batch 2]
 - Source pool: 3 channels (Weazel, Megamundo, Visit Leonida); episodes 6-8 min; ads are self-contained
   15-60s units. Macca & Friends is the flagship cartoon. Megamundo telenovelas parody Pasion de Gavilanes
   and Betty la fea (Spanish; English subs add value). [reported]
