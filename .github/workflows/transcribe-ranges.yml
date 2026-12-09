@@ -1,0 +1,53 @@
+name: Transcribe ranges (accurate, fixed language)
+on:
+  workflow_dispatch:
+    inputs:
+      source_tag: {description: Release holding the source parts, required: true, default: source-1}
+      out_tag: {description: Release to store results, required: true, default: analysis-es}
+      ranges: {description: 'JSON list of [start,end] seconds, one runner each', required: true}
+      language: {description: Language code, required: true, default: es}
+      model: {description: Whisper model, required: true, default: large-v3}
+permissions:
+  contents: write
+jobs:
+  prep:
+    runs-on: ubuntu-latest
+    steps:
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: gh release create "${{ inputs.out_tag }}" -R "${{ github.repository }}" -t "${{ inputs.out_tag }}" -n "accurate transcripts" || true
+  run:
+    needs: prep
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        r: ${{ fromJson(inputs.ranges) }}
+    env: {GH_TOKEN: "${{ github.token }}"}
+    steps:
+      - run: |
+          gh release download "${{ inputs.source_tag }}" -R "${{ github.repository }}" -p "*.part*"
+          cat $(ls *.part* | sort) > source.mp4 && rm *.part*
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q faster-whisper==1.1.1
+      - env:
+          S: ${{ matrix.r[0] }}
+          E: ${{ matrix.r[1] }}
+        run: |
+          ffmpeg -v error -ss $S -to $E -i source.mp4 -vn -ac 1 -ar 16000 chunk.wav
+          python3 - <<'PY'
+          import os, json, wave, numpy as np
+          from faster_whisper import WhisperModel
+          S = float(os.environ["S"])
+          with wave.open("chunk.wav") as w:
+              audio = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768.0
+          m = WhisperModel("${{ inputs.model }}", device="cpu", compute_type="int8", cpu_threads=os.cpu_count())
+          segs, _ = m.transcribe(audio, language="${{ inputs.language }}", beam_size=5, vad_filter=True,
+                                 word_timestamps=True, condition_on_previous_text=True)
+          out = [{"start": round(S + s.start, 2), "end": round(S + s.end, 2), "text": s.text.strip(),
+                  "words": [[round(S + w.start, 2), round(S + w.end, 2), w.word] for w in (s.words or [])]} for s in segs]
+          name = f"tx_${{ inputs.language }}_{int(S):05d}.json"
+          json.dump(out, open(name, "w"), ensure_ascii=False)
+          print(len(out), "segments ->", name)
+          PY
+          gh release upload "${{ inputs.out_tag }}" tx_*.json -R "${{ github.repository }}" --clobber
