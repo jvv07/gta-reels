@@ -1,0 +1,86 @@
+name: Analyze source (transcribe + scene cuts)
+on:
+  workflow_dispatch:
+    inputs:
+      source_tag:
+        description: Release holding the source parts
+        required: true
+        default: source-1
+      out_tag:
+        description: Release to store analysis files
+        required: true
+        default: analysis-1
+      chunks:
+        description: Number of 25-minute chunks
+        required: true
+        default: "9"
+permissions:
+  contents: write
+jobs:
+  prep:
+    runs-on: ubuntu-latest
+    outputs:
+      idx: ${{ steps.m.outputs.idx }}
+    steps:
+      - id: m
+        run: echo "idx=$(python3 -c "print(list(range(int('${{ inputs.chunks }}'))))")" >> $GITHUB_OUTPUT
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "${{ inputs.out_tag }}" -R "${{ github.repository }}" -t "${{ inputs.out_tag }}" -n "analysis of ${{ inputs.source_tag }}" || true
+  analyze:
+    needs: prep
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        i: ${{ fromJson(needs.prep.outputs.idx) }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      CHUNK: 1500
+    steps:
+      - name: Get source
+        run: |
+          gh release download "${{ inputs.source_tag }}" -R "${{ github.repository }}" -p "*.part*"
+          cat $(ls *.part* | sort) > source.mp4 && rm *.part*
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q faster-whisper==1.1.1
+      - name: Cut audio chunk
+        run: |
+          S=$(( ${{ matrix.i }} * CHUNK ))
+          echo "S=$S" >> $GITHUB_ENV
+          ffmpeg -v error -ss $S -t $CHUNK -i source.mp4 -vn -ac 1 -ar 16000 chunk.wav
+      - name: Scene cuts
+        run: |
+          ffmpeg -v info -ss $S -t $CHUNK -i source.mp4 -an \
+            -vf "fps=6,scale=320:-2,select='gt(scene,0.3)',metadata=print:file=scenes.txt" -f null - 2>/dev/null || true
+          python3 - <<'PY'
+          import os, re, json
+          S = int(os.environ["S"])
+          cuts = []
+          for line in open("scenes.txt"):
+              m = re.search(r"pts_time:([\d.]+)", line)
+              if m: cuts.append(round(S + float(m.group(1)), 2))
+          json.dump(cuts, open(f"scenes_{int(os.environ['S']):05d}.json", "w"))
+          print(len(cuts), "cuts")
+          PY
+      - name: Transcribe
+        run: |
+          python3 - <<'PY'
+          import os, json
+          from faster_whisper import WhisperModel
+          S = int(os.environ["S"])
+          m = WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=os.cpu_count())
+          segs, info = m.transcribe("chunk.wav", beam_size=1, vad_filter=True, word_timestamps=True,
+                                    multilingual=True, condition_on_previous_text=False)
+          out = []
+          for s in segs:
+              out.append({"start": round(S + s.start, 2), "end": round(S + s.end, 2), "text": s.text.strip(),
+                          "words": [[round(S + w.start, 2), round(S + w.end, 2), w.word] for w in (s.words or [])]})
+          json.dump(out, open(f"transcript_{S:05d}.json", "w"), ensure_ascii=False)
+          print(len(out), "segments")
+          PY
+      - name: Upload
+        run: gh release upload "${{ inputs.out_tag }}" transcript_*.json scenes_*.json -R "${{ github.repository }}" --clobber
