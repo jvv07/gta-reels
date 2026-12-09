@@ -18,6 +18,7 @@ FONT_DIR = "/usr/share/fonts/truetype/google-fonts/ofl"
 
 def load(analysis):
     segs = [s for f in sorted(glob.glob(f"{analysis}/transcript_*.json")) for s in json.load(open(f))]
+    segs += [s for f in sorted(glob.glob(f"{analysis}/tx_*.json")) for s in json.load(open(f))]
     cuts = sorted(c for f in glob.glob(f"{analysis}/scenes_*.json") for c in json.load(open(f)))
     return segs, cuts
 
@@ -32,12 +33,28 @@ def snap(clip, segs, cuts):
     return start, end, words
 
 
+def snap_subs(clip, segs, cuts):
+    acc = [x for x in segs if "tx" in x.get("src", "tx")]
+    subs = []
+    for t, txt in clip["subs"]:
+        cands = [x for x in segs if round(x["start"]) == t and x.get("lang") == "es"] or \
+                [x for x in segs if round(x["start"]) == t]
+        x = max(cands, key=lambda c: c["end"] - c["start"])
+        subs.append([x["start"], x["end"], txt])
+    for i in range(len(subs) - 1):               # hold each line until the next one starts (max 1.2s gap)
+        subs[i][1] = max(subs[i][1], min(subs[i + 1][0], subs[i][1] + 1.2))
+    first = subs[0][0]
+    near = [c for c in cuts if first - 1.2 <= c <= first + 0.1]
+    start = max(near) if near else max(first - 0.3, 0)
+    return start, subs[-1][1] + 0.8, subs
+
+
 def ts(t):
     t = max(t, 0)
     return f"{int(t // 3600)}:{int(t % 3600 // 60):02d}:{t % 60:05.2f}"
 
 
-def ass(hook, words, start, end):
+def ass(hook, words, start, end, subs=None):
     head = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {W}
@@ -47,12 +64,17 @@ WrapStyle: 0
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Hook,Anton,112,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,7,0,8,70,70,230,1
+Style: Sub,Archivo Black,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,5,2,2,70,70,520,1
 Style: Cap,Archivo Black,70,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,6,2,2,60,60,560,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     ev = [f"Dialogue: 0,{ts(0)},{ts(end - start)},Hook,,0,0,0,,{hook.upper()}"]
+    if subs:
+        for a, b, txt in subs:
+            ev.append(f"Dialogue: 1,{ts(a - start)},{ts(b - start)},Sub,,0,0,0,,{txt}")
+        return head + "\n".join(ev) + "\n"
     # group words into chunks of max 3 words, breaking after punctuation
     chunks, cur = [], []
     for w in words:
@@ -73,10 +95,14 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 
 
 def render(src, clip, segs, cuts, out_dir):
-    start, end, words = snap(clip, segs, cuts)
+    subs = None
+    if clip.get("subs"):
+        start, end, subs = snap_subs(clip, segs, cuts); words = []
+    else:
+        start, end, words = snap(clip, segs, cuts)
     os.makedirs(out_dir, exist_ok=True)
     sub = f"{out_dir}/{clip['id']}.ass"
-    open(sub, "w").write(ass(clip["hook"], words, start, end))
+    open(sub, "w").write(ass(clip["hook"], words, start, end, subs))
     vf = (f"[0:v]fps=30,split=2[a][b];"
           f"[a]scale=-2:{H},crop={W}:{H},boxblur=28:2,eq=brightness=-0.18[bg];"
           f"[b]scale={FG_W}:{FG_H},crop={W}:{FG_H}[fg];"
