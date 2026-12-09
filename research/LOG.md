@@ -1,5 +1,11 @@
 # Research log (newest first)
 
+## 2026-12-09: source in, batch 1 rendered
+- Source: RH9wmbJiB74 (3h25m, 1080p60 AV1) stored as release source-1. Analysis (transcripts + scene cuts) in release analysis-1, made by analyze-source.yml (9 parallel runners, ~8 min).
+- Batch 1: 32 clips (pipeline/clips_batch1.json), rendered with pipeline/render.py (~40s per clip on 2 CPUs). Review page: https://claude.ai/artifact/W1r7fB8ZcYxZEKHBjSWkeu
+- Release creation/asset upload via the session proxy is refused; full-quality clips live only in the session workspace. Re-render from source + clips json when needed.
+- Spanish (Megamundo telenovela) transcripts are rough; English subs need a translate pass before those clips are usable.
+
 ## 2026-12-07: scheduled research run
 Checked: Instagram confirmed changes since Oct 2026, Content Protection launch, AI-label rule, GTA VI TV coverage,
 Take-Two enforcement, clipper length/frequency guidance, Graph API posting libs. ~10 searches. performance.csv empty, no own data yet.
