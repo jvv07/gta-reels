@@ -29,10 +29,10 @@ Fact bank for hooks (adds information, which is what Instagram asks for):
 Pipeline to do: render.py draws one hook at 112pt for the whole clip, about 2 short lines before it covers the video.
 Fact hooks need smaller type or a second timed text line. Rewrite batch hooks before posting.
 
-Proposed experiments (first 7 posts; small samples, so treat results as direction, not proof):
-1. Fact hook vs "devs knew" hook: 3 ads/PSAs each, similar length. Measure avg_watch_s / length_s and
+Proposed experiments (first 7 posts: 4 + 2 + 1; small samples, so treat results as direction, not proof):
+1. Fact hook vs "devs knew" hook: 2 ads/PSAs each, similar length. Measure avg_watch_s / length_s and
    reach_nonfollowers_48h. Keep the style that wins on both. Every post must pass the remove-our-text test.
-2. Telenovela series: "I paused GTA 6 for a soap opera, Ep 1, 2, 3", 3 posts over a week. Measure follows_48h per 1K views
+2. Telenovela series: "I paused GTA 6 for a soap opera, Ep 1 and 2", 2 posts. Measure follows_48h per 1K views
    vs ads/PSAs. Continue if clearly higher.
 3. Ranked countdown: "Leonida PSAs ranked", 5 clips, under 45s, once. Measure shares_48h per 1K views vs single PSAs.
 Guardrail: check Account Status on day 7. If flagged, stop single clips and post only narrated or ranked formats.
