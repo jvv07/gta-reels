@@ -1,5 +1,42 @@
 # Research log (newest first)
 
+## 2026-12-09 (evening): scheduled research run
+Checked: Instagram originality rules, Content Protection, Trial Reels, Nov/Dec feature changes; top GTA 6 Reels; in-game TV
+coverage; enforcement; campaigns; clipping advice; GitHub clippers. 14 searches. performance.csv still empty.
+What changed for us:
+- CORRECTION, the big one: Instagram's own page lists subtitles as NOT a material edit, next to borders and watermarks, and
+  says on-screen text must do more than describe. Our playbook counted burned captions and English subs as protection.
+  They are not. Most batch 1 and 2 hooks are labels ("GTA 6 gun safety PSA", "Right Wing's riddle") and likely fail.
+  (creators.instagram.com/blog/rewarding-original-creators-on-instagram, /original-content-guidelines)
+- CORRECTION: Content Protection matches can be partial, so reframing does not make us safe. A match is not a strike.
+  (contentrewards.com 2026-11-26)
+- Trial Reels need 200+ followers on a professional account. Off the table at launch. (superprofile.bio citing IG Help)
+- Holiday content is live in game: a Thanksgiving radio ad was found on WKTT, reported 2026-12-02. Nothing confirmed on TV.
+  Christmas TV ads would be fresh footage few pages have. (pushsquare.com)
+- Enforcement: nothing found on released-game TV clips. Latest action is DMCAs on 11 GitHub repos of unofficial PC ports
+  (shazoo.ru 2026-12-04, headline only).
+- Theme page and Reddit advice: generic or vendor claims, no usable evidence. Nothing adopted.
+Not reachable: YouTube view counts (rate limited), X trend page (blocked), so show-by-show demand is still unmeasured.
+
+Fact bank for hooks (adds information, which is what Instagram asks for):
+- Where Does It Hurt? / iguana clip: cold-stunned iguanas really do fall out of trees in Florida. [general knowledge]
+- Telenovela: Rockstar wrote about 40 minutes of it, parody of Pasion de Gavilanes. (cut.pro 2026-11-23, citing Polygon)
+- Megamundo: Marisol (telenovela) and Yarelis (doctor) are the same actress, Camila Moreno; Tony Chiroldes and J. Eddie
+  Martinez also play in both shows. (geekradar.co 2026-12-06)
+- The Doctor Will See You Now: the doctor is J.B. Smoove. (inverse.com 2026-12-04)
+- Tyrone Show: ranked #1 GTA 6 show by Inverse; The Boondocks creator Aaron McGruder wrote for GTA 6. Do not claim he wrote
+  Tyrone, the source does not say so. (inverse.com 2026-12-04)
+Pipeline to do: render.py draws one hook at 112pt for the whole clip, about 2 short lines before it covers the video.
+Fact hooks need smaller type or a second timed text line. Rewrite batch hooks before posting.
+
+Proposed experiments (first 7 posts; small samples, so treat results as direction, not proof):
+1. Fact hook vs "devs knew" hook: 3 ads/PSAs each, similar length. Measure avg_watch_s / length_s and
+   reach_nonfollowers_48h. Keep the style that wins on both. Every post must pass the remove-our-text test.
+2. Telenovela series: "I paused GTA 6 for a soap opera, Ep 1, 2, 3", 3 posts over a week. Measure follows_48h per 1K views
+   vs ads/PSAs. Continue if clearly higher.
+3. Ranked countdown: "Leonida PSAs ranked", 5 clips, under 45s, once. Measure shares_48h per 1K views vs single PSAs.
+Guardrail: check Account Status on day 7. If flagged, stop single clips and post only narrated or ranked formats.
+
 ## 2026-12-09: source in, batch 1 rendered
 - Source: RH9wmbJiB74 (3h25m, 1080p60 AV1) stored as release source-1. Analysis (transcripts + scene cuts) in release analysis-1, made by analyze-source.yml (9 parallel runners, ~8 min).
 - Batch 1: 32 clips (pipeline/clips_batch1.json), rendered with pipeline/render.py (~40s per clip on 2 CPUs). Review page: https://claude.ai/artifact/W1r7fB8ZcYxZEKHBjSWkeu

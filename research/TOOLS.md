@@ -7,6 +7,8 @@
 | SamurAIGPT/AI-Youtube-Shorts-Generator | Whisper + LLM highlight ranking + vertical crop | Backup | Simple, scriptable |
 | ClipsAI/clipsai | Python library: WhisperX transcript-based clip finding | Building block | Good if we need custom ranking |
 | pedroluz/instapost (PyPI, MIT, v0.2.1 Feb 2026) | Python posting of Reels via official Graph API | Backup | Auto-uploads local files to Catbox (public host) to get a URL. No scheduling. Meta Business Suite stays simpler at our volume. Evaluated 2026-12-07 |
+| AgriciDaniel/claude-shorts (GitHub, MIT, 764 stars) | Claude Code skill: faster-whisper, Remotion karaoke captions, 9:16 reframe | No | Face, cursor or speaker tracking only, no documented mode for cartoons/TV; adds Node + Remotion. render.py already does our layout. Read docs only, 2026-12-09 |
+| KyaniteLabs/kinocut (GitHub, Apache-2.0, 231 stars) | FFmpeg MCP server/CLI: shorts, subtitles, pre-publish quality checks | No for now | Its `video_quality_check` could catch bad renders if we go unattended at 2-3/day. Nothing else beats render.py. Read docs only, 2026-12-09 |
 | OpusClip (paid) | Hosted clipper | Not now | $29/mo Pro covers 3h; tuned for talking heads |
 
 Open: find what GTA/gaming clip pages and r/clipping actually use for auto-posting to Instagram.

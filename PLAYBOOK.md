@@ -1,4 +1,4 @@
-# Playbook v1.1 (2026-12-07)
+# Playbook v1.2 (2026-12-09)
 
 Tags: [verified] = official source, [consensus] = repeated across clipper guides, [hypothesis] = untested idea.
 Our own numbers override everything here once we have them.
@@ -19,14 +19,25 @@ Our own numbers override everything here once we have them.
   (Explore, Reels feed). Materially edited content counts as original; watermarks, borders, credits do not.
   Eligibility returns when most posts in a 30-day window are original. [verified]
   Sources: creators.instagram.com/blog/rewarding-original-creators-on-instagram, techcrunch 2026-04-30
-- Therefore every clip gets material edits: on-screen hook text, burned captions, tight re-cuts,
-  English subs on Megamundo, and compilation/ranking formats. [hypothesis: enough to stay eligible]
+- Subtitles do NOT count as a material edit. Neither do borders, watermarks, speed changes, credits or a caption that
+  only describes the clip. What counts: on-screen text that adds context or information, narration, a storyline,
+  graphics with new information. Official self-check: if our addition were removed, would the video be virtually the
+  same? If yes, it fails. [verified]
+  Sources: creators.instagram.com/blog/rewarding-original-creators-on-instagram (2026-04-30),
+  creators.instagram.com/original-content-guidelines (read 2026-12-09)
+- Therefore every clip needs on-screen text that tells the viewer something the clip does not (a fact, a real-world
+  reference, a joke). Captions, English subs, zoom and re-cuts stay for watchability but do not protect reach.
+  [verified: subs do not count] [hypothesis: fact/joke text is enough. Compilations are not addressed by Instagram]
+- Fact hooks beat label hooks: "Florida iguanas really freeze and fall from trees" adds information, "GTA 6 gun
+  safety PSA" only describes. Fact bank in research/LOG.md 2026-12-09. [hypothesis, test now]
 - Check Account Status in the IG app weekly for recommendation-eligibility flags.
 - Content Protection (launched 2026-11-17): enrolled creators get fingerprint matches on uploads identical to
-  theirs and can track, hide, or force a credit link. Identical GTA TV footage is posted by many accounts, so never
-  upload an unaltered segment. [verified: tool exists] Source: tubefilter.com 2026-11-17
-- Make the transformation visual, not only text on top: 9:16 reframe/zoom, re-cut timing, burned captions, hook
-  text. Goal: our file is not "identical" to anyone's. [hypothesis: avoids matches]
+  theirs and can track (default), hide, or force a credit link. Identical GTA TV footage is posted by many accounts, so
+  never upload an unaltered segment. [verified: tool exists] Source: tubefilter.com 2026-11-17
+- Matches can be partial (30s of protected footage in a 60s Reel = 50% match), so do not count on reframing or re-cuts
+  to prevent them. Enrollment requires mainly original content, so repost pages should not qualify. A match is not a
+  strike; a hidden Reel loses its views but the profile is not directly penalized. [reported]
+  Source: contentrewards.com/articles/instagram-content-protection-clipping (2026-11-26)
 - AI label rule (2026-12-02): unlabeled realistic AI content loses recommendations; repeat offenders lose it
   profile-wide. Stylized content and minor AI edits exempt. GTA footage and auto-captions need no label; label any
   realistic AI-generated visual or voice. [verified] Source: techcrunch.com 2026-12-02
@@ -55,8 +66,16 @@ Our own numbers override everything here once we have them.
 - Length 20-45s; under 15s loops but converts poorly; past 60s completion drops. Cut on the reaction so it loops.
   [consensus] Source: autoclip.dev FAQ, updated 2026-11-20
 - Same niche only: every post GTA 6. [consensus]
+- Small accounts can break out: 6 of the 15 most-viewed GTA 6 Reels of launch week came from accounts under 100k.
+  Closest to our style: gravitontv, 13.4M, hook "The devs knew we would try to do this". No in-game TV clip made the
+  list, so TV is unproven at that scale. [reported] Source: tikfuel.com/most-viewed-gta-6-instagram-reels (2026-11-22)
+- Follow a hit the next day with a second of the same kind (shady00018_: 7.3M, then 5.7M). [reported] Same source.
 
 ## Posting mechanics
+- Trial Reels need a public professional account with 200+ followers that is recommendation-eligible. Use them for hook
+  tests after 200, not before. [reported] Source: superprofile.bio/guides/instagram-trial-reels, citing IG Help, 2026-10-30
+- Linked Reels were set for removal 2026-10-28: each part of a series must stand alone, with the number in the hook.
+  [reported] Source: geekout.mattnavarra.com/instagram-updates (read 2026-12-09)
 - Max 5 hashtags per post (cap since 2025-12-18). [verified] Source: keywordseverywhere IG change tracker
 - ~45% of recommended Reels are under a day old (Meta Q3 call 2026-10-21): steady daily posting, no batch dumps.
   [verified]
@@ -64,8 +83,16 @@ Our own numbers override everything here once we have them.
 - Instagram API: Creator/Business account, 50 API posts per rolling 24h (irrelevant at our volume). [verified]
 - Plan: batch of clips + captions, scheduled via Meta Business Suite or Graph API. [plan]
 
+## Monetization
+- 47 to 74 GTA 6 campaigns are live, mostly $1.00 to $1.50 per 1K views. Most want a named streamer's footage or a song
+  over the visuals; none confirmed to accept in-game TV clips. Not for us until the page has steady reach. [reported]
+  Sources: openclip.app/clipping/gta-6-clipping (2026-12-09), gtaclipper.com/campaigns (2026-12-10)
+- Rockstar's tolerance covers non-commercial use only, so a paid clip carries more takedown exposure than a page post.
+  [reported] Source: voidmob.com/blog/gta-6-clipping (2026-11-22)
+
 ## Open questions to research
+- Is on-screen fact/joke text enough to keep the page recommendation-eligible? Check Account Status on day 7 and 14.
 - Best Reel length for comedy clips in this niche (consensus says 20-45s; confirm with our data).
-- Does a reframed/edited clip still trigger Content Protection matches? Watch for "credit required"/hidden notices.
+- How often do our clips trigger Content Protection matches? Watch for "credit required"/hidden notices.
 - What GTA 6 TV pages already exist on IG and which formats they get views with.
 - Does trending audio help on clips with original dialogue? (probably keep original audio)
