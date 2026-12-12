@@ -1,5 +1,39 @@
 # Research log (newest first)
 
+## 2026-12-11: scheduled research run
+Checked: Instagram changes since 12-09, GTA VI Dec update and holiday content, enforcement, GTA 6 meme/clip page tactics, telenovela
+clip advice, collab data, cross-posting, theme-page campaigns, schedulers. 13 searches. performance.csv still empty (no posts yet).
+What changed for us:
+- Instagram: no ranking or originality change since 12-09. Only news is Instagram for TV expanding to 7 more countries (2026-12-08,
+  Mosseri on Threads). Not relevant to us. (keywordseverywhere.com/news/instagram-algorithm-updates, read 2026-12-11)
+- GTA VI: the 2026-12-08 patch is bug fixes only, no new TV or radio. (xboxygen.com 2026-12-08) Dataminers found disabled snow and
+  "Christmas radio broadcasts" in the files; nothing live yet. (fandomwire.com 2026-12-09) If Christmas TV/radio appears before 12-25,
+  record it the same day: fresh footage nobody has.
+- Enforcement: nothing new on released-game clips. Latest is still DMCAs on unofficial PC ports. (respawn.outlookindia.com)
+- Platform split: of the 22 top GTA 6 videos tracked by Virlo, 19 are on TikTok, 3 on IG Reels (biggest Reel 19.5M, @dyllieshorts).
+  (virlo.ai/trending/gta-6-memes, read 2026-12-11) We post on Instagram only, so we leave most of the niche's views on the table.
+- Telenovela: cut.pro (2026-11-23) names the cigar scene (Don Antonio punches a man, then sets him on fire with his cigar) as the
+  clip that works with zero context, 20-30s, start at the punch. It is not in batch 1 or 2. Also says a plot summary in your own
+  voice (~50s) ages better than a reaction. A narrated recap is also the strongest originality case we have.
+- Collabs: Emplifi H1 2026 (520k posts, 3,791 profiles): accounts under 10k followers get ~5x interactions on accepted collab posts
+  vs their own posts. Brand data, not gaming, but the gap is large. (emplifi.io, updated 2026-10-28)
+- Theme-page campaigns (FindClout): $90-$3,000 per 1M verified views, mid ~$500; need >=40% US audience (60% safer), likes >=1% of
+  views, bio-code verification, brand tag in first caption line. No GTA 6 campaign confirmed for theme pages. (findclout.com 2026-11-20)
+- Decision rules worth adopting from FindClout's GTA meme guide (vendor source, no data): judge on the median of the last 10 posts;
+  3 posts above median in a row = make a 4th of that shape within 24h; a format that misses median 5 times is dropped for 2 weeks.
+- Pipeline: one public automation case (ashen_one, Jul 2026, 650k impressions in <30 days, 2 new accounts) schedules TikTok as drafts
+  via Postiz and posts manually; auto-posting TikTok risked shadowbans in their view. Postiz evaluated in TOOLS.md: not now.
+Nothing found: specific named Instagram GTA 6 TV-clip pages with numbers; still unmeasured.
+
+Proposed experiments (week 1, on top of the 12-09 three; keep the 7-post plan):
+1. Cigar scene as the first Megamundo post: find it in the recording, cut 20-30s starting at the punch, English subs plus a fact
+   hook. Measure: views_48h and follows per 1K vs the other Megamundo post.
+2. Cross-post every Reel to TikTok and YouTube Shorts the same day, from the same render (no IG watermark, ours is clean). Measure:
+   views_48h per platform per clip, logged in notes. If TikTok wins on 4 of 7 clips, make TikTok co-primary.
+3. Narrated recap: one ~50s "GTA 6 telenovela explained" post with Joshua's voiceover (or a timed text storyline if he won't record).
+   Measure: avg_watch_s / length_s and follows_48h vs subbed clips; check Account Status day 7. This is our originality insurance.
+Collab (after first post that beats median): DM 5 GTA 6 pages under 100k offering a Collab post; log acceptance and reach.
+
 ## 2026-12-09 (evening): scheduled research run
 Checked: Instagram originality rules, Content Protection, Trial Reels, Nov/Dec feature changes; top GTA 6 Reels; in-game TV
 coverage; enforcement; campaigns; clipping advice; GitHub clippers. 14 searches. performance.csv still empty.

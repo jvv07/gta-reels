@@ -1,4 +1,4 @@
-# Playbook v1.2 (2026-12-09)
+# Playbook v1.3 (2026-12-11)
 
 Tags: [verified] = official source, [consensus] = repeated across clipper guides, [hypothesis] = untested idea.
 Our own numbers override everything here once we have them.
@@ -70,6 +70,13 @@ Our own numbers override everything here once we have them.
   Closest to our style: gravitontv, 13.4M, hook "The devs knew we would try to do this". No in-game TV clip made the
   list, so TV is unproven at that scale. [reported] Source: tikfuel.com/most-viewed-gta-6-instagram-reels (2026-11-22)
 - Follow a hit the next day with a second of the same kind (shady00018_: 7.3M, then 5.7M). [reported] Same source.
+- Telenovela lead clip: the cigar scene (Don Antonio's punch, then the cigar fire), 20-30s, start on the punch; works with zero
+  context. A ~50s plot recap in our own voice is the other format named. [reported] Source: cut.pro/en/blog (2026-11-23)
+- Decision rules: judge on the median of the last 10 posts, not the best one. 3 above median in a row = post a 4th of that shape
+  within 24h. A format below median 5 times = drop it for 2 weeks. Flat median after 21 days = change the angle, not the volume.
+  [consensus, vendor source] Source: findclout.com/aura-farm/how-to-grow-a-gta-meme-page (2026-11-20)
+- Holiday: Christmas radio broadcasts and snow are in the game files, switched off (2026-12-09). If they go live, record and post
+  the same day. [reported] Source: fandomwire.com 2026-12-09
 
 ## Posting mechanics
 - Trial Reels need a public professional account with 200+ followers that is recommendation-eligible. Use them for hook
@@ -82,11 +89,17 @@ Our own numbers override everything here once we have them.
 - 2-3/day after ramp, spaced several hours apart; test 6-9pm local first. [consensus] Source: autoclip.dev 2026-11-20
 - Instagram API: Creator/Business account, 50 API posts per rolling 24h (irrelevant at our volume). [verified]
 - Plan: batch of clips + captions, scheduled via Meta Business Suite or Graph API. [plan]
+- TikTok carries most GTA 6 short-video views: 19 of the 22 top GTA 6 videos tracked were TikTok, 3 IG Reels. Cross-post every
+  clip to TikTok and YouTube Shorts from the clean render. [reported] Source: virlo.ai/trending/gta-6-memes (read 2026-12-11)
+- Collab posts: accounts under 10k followers got ~5x interactions on accepted collab posts vs solo posts (H1 2026, 520k posts,
+  brands not gaming). Invite GTA 6 pages as collaborators once a post beats our median. [reported] Source: emplifi.io (2026-10-28)
 
 ## Monetization
 - 47 to 74 GTA 6 campaigns are live, mostly $1.00 to $1.50 per 1K views. Most want a named streamer's footage or a song
   over the visuals; none confirmed to accept in-game TV clips. Not for us until the page has steady reach. [reported]
   Sources: openclip.app/clipping/gta-6-clipping (2026-12-09), gtaclipper.com/campaigns (2026-12-10)
+- Theme-page campaigns (FindClout): $90-$3,000 per 1M verified views, mid ~$500. Need >=40% US audience, likes >=1% of views,
+  bio-code verification, brand tag in caption line 1. No GTA 6 theme-page campaign confirmed. [reported] Source: findclout.com 2026-11-20
 - Rockstar's tolerance covers non-commercial use only, so a paid clip carries more takedown exposure than a page post.
   [reported] Source: voidmob.com/blog/gta-6-clipping (2026-11-22)
 
