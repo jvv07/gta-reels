@@ -1,4 +1,4 @@
-# Playbook v1.3 (2026-12-11)
+# Playbook v1.4 (2026-12-14)
 
 Tags: [verified] = official source, [consensus] = repeated across clipper guides, [hypothesis] = untested idea.
 Our own numbers override everything here once we have them.
@@ -75,6 +75,14 @@ Our own numbers override everything here once we have them.
 - Decision rules: judge on the median of the last 10 posts, not the best one. 3 above median in a row = post a 4th of that shape
   within 24h. A format below median 5 times = drop it for 2 weeks. Flat median after 21 days = change the angle, not the volume.
   [consensus, vendor source] Source: findclout.com/aura-farm/how-to-grow-a-gta-meme-page (2026-11-20)
+- Lead TV moment: the anti-furry content is the most-covered in-game TV moment of launch (TV PSA "Furry activity of any kind is
+  illegal in the state of Leonida", an "Anti-Furry Association" message, plus a linked encounter where cops surround a man in a fox
+  suit, "Chase", whom the player can free). Covered by Kotaku, Newsweek, Vice, Dexerto, PinkNews; Japanese artists remixed the
+  standoff scene on X. We have it: psa_furries (batch 1). Post it first, with a fact hook tying the PSA to the mission. [reported]
+  Sources: thepinknews.com 2026-11-19, automaton-media.com 2026-11-24, dotesports/kotaku/newsweek (search results 2026-12-14)
+- TikTok launch week top 10 GTA 6 videos (4.2M-17.5M): 6 of 10 are character-driven moments; small accounts (647 to 5,946
+  followers) got there with 5-38s clips; a 67s NPC compilation did 14.7M. No TV clip in the top 10. [reported]
+  Source: tikfuel.com/most-viewed-gta-6-tiktoks (2026-11-21)
 - Holiday: Christmas radio broadcasts and snow are in the game files, switched off (2026-12-09). If they go live, record and post
   the same day. [reported] Source: fandomwire.com 2026-12-09
 
@@ -91,6 +99,13 @@ Our own numbers override everything here once we have them.
 - Plan: batch of clips + captions, scheduled via Meta Business Suite or Graph API. [plan]
 - TikTok carries most GTA 6 short-video views: 19 of the 22 top GTA 6 videos tracked were TikTok, 3 IG Reels. Cross-post every
   clip to TikTok and YouTube Shorts from the clean render. [reported] Source: virlo.ai/trending/gta-6-memes (read 2026-12-11)
+- TikTok: For You feed excludes "unoriginal or reused material without anything new" (not deleted, just not recommended). Same rule as
+  Instagram in effect: the fact/joke text must be on the TikTok upload too. YouTube's reused-content rule hits monetization, not
+  reach. [reported, quoting platform pages] Source: cut.pro/en/blog/reposts-dont-pay-x-meta-youtube-2026 (2026-10-03)
+- Collaborators can be added to a Reel after it is live (Edit, Tag people), up to 5. Once accepted, it shows on their profile and to
+  their followers. So invite only on Reels that already beat our median at 48h. [reported] Source: skedsocial.com (updated
+  2026-10-09, citing IG Help Center)
+- Scheduling Reels does not hurt reach (Mosseri). [reported] Source: metricool.com/instagram-news (read 2026-12-14)
 - Collab posts: accounts under 10k followers got ~5x interactions on accepted collab posts vs solo posts (H1 2026, 520k posts,
   brands not gaming). Invite GTA 6 pages as collaborators once a post beats our median. [reported] Source: emplifi.io (2026-10-28)
 

@@ -1,5 +1,37 @@
 # Research log (newest first)
 
+## 2026-12-14: scheduled research run
+Checked: Instagram changes since 12-11, GTA VI updates and Christmas content, Rockstar/Take-Two enforcement, top GTA 6 TikToks,
+trending TV moments, collab mechanics, TikTok/YouTube originality rules, auto-posting tools. 13 searches. performance.csv still empty:
+no Reel posted yet, 5 days after batch 1 was rendered. Every experiment below waits on the first post.
+What changed for us:
+- Instagram: no ranking or originality change since 12-11. Trial Reels daily cap (~20/day, unconfirmed test) does not touch us.
+  Mosseri: scheduling Reels does not hurt reach. (metricool.com/instagram-news, read 2026-12-14; lindseygamble.com)
+- Collab mechanics: collaborators can be added after a Reel is live, up to 5. Cheaper than pre-arranged collabs: post solo, invite
+  only on winners. (skedsocial.com, updated 2026-10-09, citing IG Help)
+- TikTok: For You excludes "unoriginal or reused material without anything new". So cross-posts need the same fact/joke text as IG,
+  or they get no reach. YouTube's reused-content rule only affects monetization. (cut.pro 2026-10-03)
+- GTA VI: still no Christmas content live. Last patch 12-08 (fixes only); gta6missions.org (reviewed 12-10) says no seasonal event
+  announced. Only holiday content remains the Thanksgiving radio ad. (gameinformer 2026-12-01)
+- Enforcement: nothing new on clips. Take-Two GitHub DMCAs (12-01, 12-03) are PC-port repos again. Rockstar's spoiler/cutscene policy
+  coverage (maxwanted.com 2026-11-04) cites no actual takedown.
+- Trending TV moment: the anti-furry PSA/"Anti-Furry Association" plus the linked fox-suit standoff is the most-covered in-game TV
+  content of launch (Kotaku, Newsweek, Vice, Dexerto, PinkNews 2026-11-19; Japanese fan-art remix trend on X, automaton 2026-11-24;
+  an X post calls it "the PSA that broke the internet"). No view counts found. We already have it: psa_furries, batch 1.
+- TikTok launch week top 10 (tikfuel 2026-11-21): accounts with 647 to 5,946 followers hit 4.4M-15.9M with 5-38s clips; 6 of 10 are
+  character moments; a 67s NPC compilation did 14.7M. No TV clip in the top 10.
+- Not useful: "Megamundo Clips" on YouTube is a general facts channel, not a competitor. r/clipping search returned only vendor blogs.
+- Tools: no new tool evaluated (openshorts social-posting page failed to load; postr, trypost seen in results only).
+
+Proposed experiments (next 7 days, after posting starts):
+1. Furry PSA first: post psa_furries as Reel #1 with a fact hook linking it to the mission (e.g. "This GTA 6 PSA is why the cops
+   surround a guy in a fox suit"). Measure: views_48h and reach_nonfollowers_48h vs median of posts 1-7. If it is the top post,
+   cut a second furry piece (hunter "shoot on sight" message if it is in the recording) within 24h.
+2. Retro collab: when a Reel beats median at 48h, add 2-3 GTA 6 pages under 100k as collaborators on that live Reel via DM ask.
+   Measure: acceptances out of asks, views and follows in the 48h after acceptance vs the 48h before.
+3. Short vs medium on TikTok: cross-post all clips; tag each in notes as <20s or 25-45s. Measure: TikTok views_48h median per band
+   after 7 posts. If <20s wins clearly, add a 10-20s TikTok cut of each clip.
+
 ## 2026-12-11: scheduled research run
 Checked: Instagram changes since 12-09, GTA VI Dec update and holiday content, enforcement, GTA 6 meme/clip page tactics, telenovela
 clip advice, collab data, cross-posting, theme-page campaigns, schedulers. 13 searches. performance.csv still empty (no posts yet).
