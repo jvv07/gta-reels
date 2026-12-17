@@ -1,4 +1,4 @@
-# Playbook v1.4 (2026-12-14)
+# Playbook v1.5 (2026-12-16)
 
 Tags: [verified] = official source, [consensus] = repeated across clipper guides, [hypothesis] = untested idea.
 Our own numbers override everything here once we have them.
@@ -85,6 +85,15 @@ Our own numbers override everything here once we have them.
   Source: tikfuel.com/most-viewed-gta-6-tiktoks (2026-11-21)
 - Holiday: Christmas radio broadcasts and snow are in the game files, switched off (2026-12-09). If they go live, record and post
   the same day. [reported] Source: fandomwire.com 2026-12-09
+  Still not live as of 2026-12-16: no report of Christmas TV or radio in game; only the Thanksgiving radio ad was timed content.
+  [reported] Sources: insider-gaming.com 2026-12-01, search 2026-12-16
+- The GTA 6 launch wave is over: on 2026-12-15 every GTA 6 topic Virlo tracks was steady or fading, and the top 10 GTA 6 videos
+  were all posted Nov 8-19. Hooks cannot lean on launch hype. Aim them at people who never sat through the in-game TV
+  ("Rockstar hid a full telenovela inside GTA 6"). [reported: trend data] [hypothesis: hook angle]
+  Source: virlo.ai/trending/gta-6-memes (read 2026-12-16)
+- Clip pages still grow fast under the originality rule: WASTED (stunts, fails, viral clips) gained +1.6M US followers in Nov 2026,
+  Wealth (credited viral clips) +3.5M. Big established accounts, so this shows demand for the format, not that a new repost page
+  gets reach. [reported] Source: netinfluencer.com (fastest-growing US IG accounts, Nov 2026)
 
 ## Posting mechanics
 - Trial Reels need a public professional account with 200+ followers that is recommendation-eligible. Use them for hook
@@ -115,6 +124,10 @@ Our own numbers override everything here once we have them.
   Sources: openclip.app/clipping/gta-6-clipping (2026-12-09), gtaclipper.com/campaigns (2026-12-10)
 - Theme-page campaigns (FindClout): $90-$3,000 per 1M verified views, mid ~$500. Need >=40% US audience, likes >=1% of views,
   bio-code verification, brand tag in caption line 1. No GTA 6 theme-page campaign confirmed. [reported] Source: findclout.com 2026-11-20
+- General GTA 6 campaigns on Content Rewards (2026-12-12) are all song promos: "Tokyo Girl" $0.50/1K (IG, TikTok; max $36/clip,
+  82% of budget spent), "Bass Down Low" $1.00/1K, "Handful of Diamond Rings" $1.50/1K. Each needs the song audible over action
+  footage (chases, heists), which buries TV dialogue. Not a fit for our clips. [reported] Source: contentrewards.com/articles/gta-6-clipping
+  (updated 2026-12-12)
 - Rockstar's tolerance covers non-commercial use only, so a paid clip carries more takedown exposure than a page post.
   [reported] Source: voidmob.com/blog/gta-6-clipping (2026-11-22)
 

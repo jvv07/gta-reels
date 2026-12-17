@@ -1,5 +1,32 @@
 # Research log (newest first)
 
+## 2026-12-16: scheduled research run
+Checked: Instagram changes since 12-14, GTA VI Christmas content, enforcement, GTA 6 trend data, fastest-growing IG accounts,
+GTA 6 campaigns, posting and subtitle tools. 12 searches. performance.csv still empty: no Reel posted, 7 days after batch 1.
+What changed for us:
+- Instagram: no ranking, originality or Reels change since 12-14 (metricool 12-11, postd Dec roundup, gainapp 12-03). Nothing to act on.
+- GTA VI: still no Christmas TV or radio live. Only timed content so far is the Thanksgiving radio ad. (insider-gaming 2026-12-01)
+- Enforcement: nothing new on gameplay or TV clips. Latest Take-Two actions remain leaks and AI fakes.
+- Trend data: the launch wave is over. Virlo (read 12-16): all GTA 6 topics steady or fading on 12-15; top 10 GTA 6 videos all posted
+  Nov 8-19 (top Reel @juliantaytm 11.8M); the only December entry is @playerorbgaming 3.6M on TikTok (12-10). Every week unposted
+  costs more than any tactic gains. Hooks should target people who never watched the in-game TV, not launch hype.
+- Clip format still scales: WASTED +1.6M and Wealth +3.5M US followers in Nov 2026, both built on short viral clips; Rockstar +1.8M.
+  (netinfluencer.com) Demand signal only; these are large established pages.
+- Monetization: the general GTA 6 campaigns on Content Rewards (12-12) are song promos at $0.50-$1.50/1K that need the song over
+  action footage. Not usable for TV clips. Streamer campaigns need named-streamer footage.
+- Tools: Upload-Post (no: free plan 10 uploads/month, no TikTok), SmartSub (no: duplicates our pipeline), opensubs (backup),
+  reels-autopost-skill (not readable, outside GitHub scope). Native free schedulers stay the plan.
+- Not found: any named IG page posting GTA 6 TV clips with numbers.
+
+Proposed experiments (next 7 days):
+1. Start posting now, with discovery hooks: Reel #1 psa_furries, then 1/day. Alternate hook style per post: discovery ("GTA 6 has a
+   whole TV channel that bans furries") vs fact (12-09 fact bank). Measure reach_nonfollowers_48h / views_48h and avg_watch_s / length_s
+   per style after 6 posts.
+2. Christmas watch: if Christmas TV or radio goes live before 12-26, grab a recording with fetch-source.yml the same day and post
+   within 24h. Measure views_48h vs median of all prior posts. Fresh footage is the one edge left now the launch wave has faded.
+3. Cross-post each Reel to TikTok and Shorts with the native free schedulers (Meta Business Suite, TikTok web, YouTube Studio).
+   Measure views_48h per platform; log in notes. Unchanged from 12-11, still not started.
+
 ## 2026-12-14: scheduled research run
 Checked: Instagram changes since 12-11, GTA VI updates and Christmas content, Rockstar/Take-Two enforcement, top GTA 6 TikToks,
 trending TV moments, collab mechanics, TikTok/YouTube originality rules, auto-posting tools. 13 searches. performance.csv still empty:
