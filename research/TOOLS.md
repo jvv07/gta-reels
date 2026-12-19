@@ -14,6 +14,8 @@
 | buxuku/SmartSub (GitHub, MIT, 6.3k stars, active) | Desktop app: local Whisper transcribe, subtitle translate, burn-in | No | Same steps render.py and transcribe-ranges.yml already run; machine translation is exactly what kills Megamundo jokes. Search listing only, 2026-12-16 |
 | open-subs/opensubs (GitHub, AGPL-3.0, 197 stars) | In-browser Whisper subtitles, translate, style, burn-in, no upload | Backup | Only if Joshua wants to fix subs himself without our pipeline. Search listing only, 2026-12-16 |
 | artemiimillier/reels-autopost-skill (GitHub, MIT, 4 stars) | AI-agent skill to auto-post to IG, TikTok, Shorts via official APIs | Not read | Repo outside this session's GitHub scope; appears to wrap a paid posting API. 2026-12-16 |
+| danielehrhardt/postr (GitHub, MIT, 1 star) | Node/Python uploader to TikTok, Shorts, Reels with scheduling | No | Uses Instagram private API (account ban risk), 2 commits, unmaintained. GitHub page only, 2026-12-18 |
+| getopenpost/openpost (GitHub, AGPL-3.0, ~1.1k stars) | Self-hosted scheduler, 20 networks incl. IG, TikTok, YouTube; Docker | Not now | Same blocker as Postiz: own Meta/TikTok/YouTube developer apps (30-60 min setup each plus approval); hosted $29/mo. Listing page only, 2026-12-18 |
 | OpusClip (paid) | Hosted clipper | Not now | $29/mo Pro covers 3h; tuned for talking heads |
 
 Open: find what GTA/gaming clip pages and r/clipping actually use for auto-posting to Instagram.

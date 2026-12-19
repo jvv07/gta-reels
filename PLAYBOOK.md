@@ -1,4 +1,4 @@
-# Playbook v1.5 (2026-12-16)
+# Playbook v1.6 (2026-12-18)
 
 Tags: [verified] = official source, [consensus] = repeated across clipper guides, [hypothesis] = untested idea.
 Our own numbers override everything here once we have them.
@@ -87,6 +87,8 @@ Our own numbers override everything here once we have them.
   the same day. [reported] Source: fandomwire.com 2026-12-09
   Still not live as of 2026-12-16: no report of Christmas TV or radio in game; only the Thanksgiving radio ad was timed content.
   [reported] Sources: insider-gaming.com 2026-12-01, search 2026-12-16
+  Still not live as of 2026-12-16: Rockstar's Dec 17 to Jan 6 holiday event is GTA Online only and does not mention GTA VI.
+  [reported] Source: gamebrief.net/gta-6/gta-6-christmas-event-update-is-there-one (2026-12-16)
 - The GTA 6 launch wave is over: on 2026-12-15 every GTA 6 topic Virlo tracks was steady or fading, and the top 10 GTA 6 videos
   were all posted Nov 8-19. Hooks cannot lean on launch hype. Aim them at people who never sat through the in-game TV
   ("Rockstar hid a full telenovela inside GTA 6"). [reported: trend data] [hypothesis: hook angle]
@@ -117,6 +119,21 @@ Our own numbers override everything here once we have them.
 - Scheduling Reels does not hurt reach (Mosseri). [reported] Source: metricool.com/instagram-news (read 2026-12-14)
 - Collab posts: accounts under 10k followers got ~5x interactions on accepted collab posts vs solo posts (H1 2026, 520k posts,
   brands not gaming). Invite GTA 6 pages as collaborators once a post beats our median. [reported] Source: emplifi.io (2026-10-28)
+
+- Volume: 1K-10K follower accounts posting 7+ Reels/week grew a median 16.2% followers/month vs 3.7% under 2/week (~3,600
+  accounts, Oct 2025 to Aug 2026). Correlational, vendor data. Aim for 7/week from week 1. [reported] Source: viral.app/blog/guides/
+  instagram-growth-hacks (updated 2026-10-01)
+- Shares mark a winner: breakout Reels (10x account median) averaged 5.6 shares per 1K views vs 2.0 below median; comments per 1K
+  were lower on breakouts. Track shares_48h / views_48h * 1000 per post; 5.6 is the bar. Hashtags near neutral (1.05x). [reported]
+  Same source.
+- New clip page: judge after 30 posts in one format; most views arrive in the first 4 days, so log 24h and day 4; reply to every
+  comment in the first hour; pin a comment that asks a question or takes a side; keep on-screen text out of the bottom fifth.
+  [consensus, vendor source] Source: findclout.com/aura-farm/how-to-get-views-on-a-new-clip-page (2026-11-20)
+- New accounts often get a test boost around post 4-5 (20-100K views), then drop to 1-5K. Do not change format on that drop alone.
+  [reported: forum opinion] Source: blackhatworld.com thread 21281523 (Jun to Oct 2026)
+- Instagram Features (limited test since 2026-10-26): horizontal video up to 90 min plus up to 8 linked Reels. Not for us: a full
+  TV episode is an unaltered upload. Episodic Reels (series hub) still a test with select creators. [reported] Sources:
+  fastcompany.com/91630089, 9to5mac.com 2026-10-26, socialmediaexaminer.com 2026-07-09
 
 ## Monetization
 - 47 to 74 GTA 6 campaigns are live, mostly $1.00 to $1.50 per 1K views. Most want a named streamer's footage or a song

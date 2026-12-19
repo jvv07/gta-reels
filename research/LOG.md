@@ -1,5 +1,40 @@
 # Research log (newest first)
 
+## 2026-12-18: scheduled research run
+Checked: Instagram changes since 12-16, Instagram Features and episodic Reels, GTA VI holiday content, enforcement, growth data for
+Reels accounts, new-clip-page tactics, campaigns, open-source schedulers. 13 searches. performance.csv still empty: no Reel posted,
+9 days after batch 1.
+What changed for us:
+- Instagram: no ranking, originality or Reels change since 12-16 (keywordseverywhere tracker, last entry 12-09; metricool page 12-11).
+- Instagram "Features" (limited test since 2026-10-26): horizontal videos up to 90 min, plus up to 8 Reels that link to the full video.
+  Not for us: a full TV episode is an unaltered upload and fails the originality rule. Watch only. (fastcompany, 9to5mac 2026-10-26)
+- Episodic Reels (series hub on profile) is still a test with select creators. (socialmediaexaminer 2026-07-09) Keep standalone parts.
+- GTA VI: no Christmas content live as of 12-16. Rockstar's Dec 17 to Jan 6 holiday event is GTA Online only and does not mention GTA VI.
+  A Christmas House exists in Key Lento (Sunset Drive) per players, not TV. (gamebrief.net 2026-12-16)
+- Enforcement: nothing new. Latest Take-Two actions remain leaks, AI fakes and PC-port repos.
+- Growth data (viral.app, Oct 2025 to Aug 2026, vendor, correlational):
+  - 1K-10K accounts posting 7+ Reels/week grew 16.2%/month in followers vs 3.7% for under 2/week (~3,600 accounts).
+  - Breakout Reels (10x account median) had 5.6 shares per 1K views vs 2.0 for below-median Reels; comments per 1K were lower
+    (0.20 vs 0.46). Shares, not comments, mark a winner. 4.9% of 1.2M Reels broke out.
+  - Hashtags near neutral: tagged Reels 1.05x views of untagged in the same account.
+- New clip page tactics (FindClout 2026-11-20, vendor): judge after 30 posts in one format; most views land in the first 4 days, so
+  check at 24h and day 4; reply to every comment in the first hour; pin a comment that asks a question or takes a side; keep text
+  out of the bottom fifth of the frame.
+- New-account pattern (BlackHatWorld thread, Jun to Oct 2026, forum opinion): new IG accounts often get 20-100K views around post 4-5,
+  then drop to 1-5K as the test boost ends. Expect it; do not change format on that drop alone.
+- Monetization: no GTA 6 or TV-clip campaign found on Content Rewards beyond the song promos logged 12-16. Nothing new.
+- Tools: postr (no: 1 star, uses Instagram private API, ban risk), OpenPost (not now: AGPL, ~1.1K stars, needs our own developer
+  apps like Postiz). Native free schedulers stay the plan.
+- Not found: any named IG page posting GTA 6 TV clips with numbers. Virlo trend page needed approval this run, not read.
+
+Proposed experiments (next 7 days):
+1. Post now, 7 Reels in 7 days (psa_furries first, then 1/day). The 7+/week band is where small accounts grew 4x faster. Measure:
+   follows per week and median views_48h of posts 1-7; record a day-4 view count in notes.
+2. Pinned side-taking comment on every post (e.g. "Is this worse than real Florida laws? Yes or no"), plus first-hour replies to every
+   comment. Measure: comments per post and shares per 1K views vs the 5.6/1K breakout benchmark.
+3. Share prompt on alternate posts: caption line 1 "Send this to someone who..." on posts 2, 4, 6; none on 1, 3, 5, 7. Measure:
+   shares_48h per 1K views_48h, prompt vs no prompt.
+
 ## 2026-12-16: scheduled research run
 Checked: Instagram changes since 12-14, GTA VI Christmas content, enforcement, GTA 6 trend data, fastest-growing IG accounts,
 GTA 6 campaigns, posting and subtitle tools. 12 searches. performance.csv still empty: no Reel posted, 7 days after batch 1.
