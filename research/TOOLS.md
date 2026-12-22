@@ -16,6 +16,7 @@
 | artemiimillier/reels-autopost-skill (GitHub, MIT, 4 stars) | AI-agent skill to auto-post to IG, TikTok, Shorts via official APIs | Not read | Repo outside this session's GitHub scope; appears to wrap a paid posting API. 2026-12-16 |
 | danielehrhardt/postr (GitHub, MIT, 1 star) | Node/Python uploader to TikTok, Shorts, Reels with scheduling | No | Uses Instagram private API (account ban risk), 2 commits, unmaintained. GitHub page only, 2026-12-18 |
 | getopenpost/openpost (GitHub, AGPL-3.0, ~1.1k stars) | Self-hosted scheduler, 20 networks incl. IG, TikTok, YouTube; Docker | Not now | Same blocker as Postiz: own Meta/TikTok/YouTube developer apps (30-60 min setup each plus approval); hosted $29/mo. Listing page only, 2026-12-18 |
+| schwwaaa/AdSlicer (GitHub, no license, 0 stars) | Desktop app (Tauri/OpenCV) that finds commercial breaks in broadcast/VHS captures and exports ads | No | VHS-focused, unvalidated off macOS, no license. render.py already snaps clips to scene cuts (scenes_*.json), so PySceneDetect/ffmpeg blackdetect add nothing. GitHub page only, 2026-12-21 |
 | OpusClip (paid) | Hosted clipper | Not now | $29/mo Pro covers 3h; tuned for talking heads |
 
 Open: find what GTA/gaming clip pages and r/clipping actually use for auto-posting to Instagram.

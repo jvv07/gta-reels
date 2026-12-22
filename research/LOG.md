@@ -1,5 +1,38 @@
 # Research log (newest first)
 
+## 2026-12-21: scheduled research run
+Checked: Instagram changes since 12-18, GTA VI holiday content, enforcement, Virlo trend data, GTA 6 paid campaigns, competitor TV-clip
+posts, share/hook data, ad-splitting tools. 12 searches. performance.csv still empty: no Reel posted, 12 days after batch 1. Batch 1
+hooks in clips_batch1.json are still the label hooks flagged on 12-09 ("GTA 6 gun safety PSA", "Right Wing's riddle").
+What changed for us:
+- Instagram: one item since 12-18. Mosseri (Threads, 12-18): no secret banned-word list, and "link in bio" in a caption does not limit
+  reach. (keywordseverywhere tracker, updated 12-19) Week of 12-10: "Captured with a camera" label and a pre-publish notice when AI is
+  detected in a file (stackinfluence 12-10). Neither touches GTA footage. No ranking, originality or Trial Reels change.
+- GTA VI: still no Christmas content in story mode as of 12-18; Rockstar has confirmed nothing. Snow seen so far is a mod-menu unlock of
+  disabled files. An X account (@Cravingchaoss, 12-16) claims a GTA 6 "Winter Snow & Holiday Event" on 12-22. Unconfirmed, but cheap to
+  check tomorrow. (ibtimes.sg 2026-12-18)
+- Enforcement: nothing new. Latest Take-Two actions remain leaks, old-map videos and AI fakes.
+- Trend: Virlo data to 12-20: every GTA 6 topic still steady or fading, no December video in the top 10. Top Reels remain @dyllieshorts
+  19.5M and @juliantaytm 11.8M (both November).
+- Competitors: YouTube Shorts already carry GTA 6 TV clips with discovery titles: "GTA 6 has its own TV, and it's unhinged", "Insane GTA 6
+  in-game BuckMe Commercial", "GTA 6 commercials never fail to entertain!". View counts not readable (YouTube blocked from this
+  session). The BuckMe ad is our ad_buckme: assume it is already out there unaltered, so our version needs the fact text to stand apart.
+- Monetization: 31 GTA 6 campaigns open on Content Rewards as of 12-12, $0.30-$2.00 per 1K (median $1.00), ~$49.7K budget left. The three
+  named are streamer clip campaigns, mostly TikTok only. The Black Friday Heist contest ended 12-09. Still nothing for TV clips.
+  (contentrewards.com/blog/game-awards-2026-clipping, modified 12-15)
+- Hook vs timing (weak source: ReachLab Telegram post, undated, n=1,200 Reels, regression): posting time explained 3.8% of reach
+  variance, hook/first 3s 31%, save+share rate 27%. Direction matches viral.app: fix hooks before tuning post times.
+- Tools: AdSlicer (no: 0 stars, no license, VHS-focused GUI). PySceneDetect/ffmpeg blackdetect not needed: render.py already snaps to
+  scenes_*.json cuts.
+
+Proposed experiments (Dec 21-28):
+1. Start posting, 1/day for 7 days, hooks rewritten first: replace every label hook in the first 7 clips with a discovery or fact hook
+   ("GTA 6 has a TV channel that bans furries"). Measure: median views_48h of posts 1-7 and shares per 1K views_48h vs the 5.6 bar.
+2. Holiday check 12-22: boot GTA VI on 12-22 or 12-23, look for snow and tune Weazel/radio for Christmas content. If live, record 20 min
+   with fetch-source.yml and post within 24h. Measure: views_48h vs median of posts 1-7.
+3. "GTA 6 Ad of the Day #N" series for the 6 batch-1 commercials, same title card style, one per day on Reels and Shorts. Measure:
+   follows_48h per 1K views for series posts vs the PSA/show posts; if series wins by 1.5x after 6 posts, make every ad a numbered part.
+
 ## 2026-12-18: scheduled research run
 Checked: Instagram changes since 12-16, Instagram Features and episodic Reels, GTA VI holiday content, enforcement, growth data for
 Reels accounts, new-clip-page tactics, campaigns, open-source schedulers. 13 searches. performance.csv still empty: no Reel posted,

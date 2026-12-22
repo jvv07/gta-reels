@@ -1,4 +1,4 @@
-# Playbook v1.6 (2026-12-18)
+# Playbook v1.7 (2026-12-21)
 
 Tags: [verified] = official source, [consensus] = repeated across clipper guides, [hypothesis] = untested idea.
 Our own numbers override everything here once we have them.
@@ -89,10 +89,17 @@ Our own numbers override everything here once we have them.
   [reported] Sources: insider-gaming.com 2026-12-01, search 2026-12-16
   Still not live as of 2026-12-16: Rockstar's Dec 17 to Jan 6 holiday event is GTA Online only and does not mention GTA VI.
   [reported] Source: gamebrief.net/gta-6/gta-6-christmas-event-update-is-there-one (2026-12-16)
+  Still nothing confirmed as of 2026-12-18; snow clips online are mod-menu unlocks. One X account (@Cravingchaoss, 2026-12-16) claims a
+  GTA 6 "Winter Snow & Holiday Event" on 2026-12-22: unconfirmed, check in game that day. [reported] Source: ibtimes.sg 2026-12-18
 - The GTA 6 launch wave is over: on 2026-12-15 every GTA 6 topic Virlo tracks was steady or fading, and the top 10 GTA 6 videos
   were all posted Nov 8-19. Hooks cannot lean on launch hype. Aim them at people who never sat through the in-game TV
   ("Rockstar hid a full telenovela inside GTA 6"). [reported: trend data] [hypothesis: hook angle]
-  Source: virlo.ai/trending/gta-6-memes (read 2026-12-16)
+  Source: virlo.ai/trending/gta-6-memes (read 2026-12-16; unchanged in data to 2026-12-20, read 2026-12-21)
+- Competing TV clips exist on YouTube Shorts with discovery titles ("GTA 6 has its own TV, and it's unhinged", "Insane GTA 6 in-game
+  BuckMe Commercial"). Assume any ad we post is already out there unaltered; our fact text is what separates it. [reported: titles
+  only, view counts unread] Source: web search 2026-12-21
+- Hook quality explained 31% of Reel reach variance and save+share rate 27%, posting time 3.8% (n=1,200, regression). Fix hooks
+  before tuning post times. [reported: undated Telegram post, unknown author, weak] Source: t.me/s/ReachLabReports/13 (read 2026-12-21)
 - Clip pages still grow fast under the originality rule: WASTED (stunts, fails, viral clips) gained +1.6M US followers in Nov 2026,
   Wealth (credited viral clips) +3.5M. Big established accounts, so this shows demand for the format, not that a new repost page
   gets reach. [reported] Source: netinfluencer.com (fastest-growing US IG accounts, Nov 2026)
@@ -103,6 +110,8 @@ Our own numbers override everything here once we have them.
 - Linked Reels were set for removal 2026-10-28: each part of a series must stand alone, with the number in the hook.
   [reported] Source: geekout.mattnavarra.com/instagram-updates (read 2026-12-09)
 - Max 5 hashtags per post (cap since 2025-12-18). [verified] Source: keywordseverywhere IG change tracker
+- No banned-word list; "link in bio" in a caption does not limit reach (Mosseri on Threads, 2026-12-18). [verified]
+  Source: keywordseverywhere.com/news/instagram-algorithm-updates (updated 2026-12-19)
 - ~45% of recommended Reels are under a day old (Meta Q3 call 2026-10-21): steady daily posting, no batch dumps.
   [verified]
 - 2-3/day after ramp, spaced several hours apart; test 6-9pm local first. [consensus] Source: autoclip.dev 2026-11-20
@@ -145,6 +154,9 @@ Our own numbers override everything here once we have them.
   82% of budget spent), "Bass Down Low" $1.00/1K, "Handful of Diamond Rings" $1.50/1K. Each needs the song audible over action
   footage (chases, heists), which buries TV dialogue. Not a fit for our clips. [reported] Source: contentrewards.com/articles/gta-6-clipping
   (updated 2026-12-12)
+- As of 2026-12-12: 31 GTA 6 campaigns open on Content Rewards, $0.30-$2.00 per 1K (median $1.00), ~$49.7K budget left; named ones are
+  streamer clip campaigns, mostly TikTok only. Still none for TV clips. [reported] Source: contentrewards.com/blog/game-awards-2026-clipping
+  (modified 2026-12-15)
 - Rockstar's tolerance covers non-commercial use only, so a paid clip carries more takedown exposure than a page post.
   [reported] Source: voidmob.com/blog/gta-6-clipping (2026-11-22)
 
