@@ -1,4 +1,4 @@
-# Playbook v1.7 (2026-12-21)
+# Playbook v1.8 (2026-12-23)
 
 Tags: [verified] = official source, [consensus] = repeated across clipper guides, [hypothesis] = untested idea.
 Our own numbers override everything here once we have them.
@@ -91,6 +91,11 @@ Our own numbers override everything here once we have them.
   [reported] Source: gamebrief.net/gta-6/gta-6-christmas-event-update-is-there-one (2026-12-16)
   Still nothing confirmed as of 2026-12-18; snow clips online are mod-menu unlocks. One X account (@Cravingchaoss, 2026-12-16) claims a
   GTA 6 "Winter Snow & Holiday Event" on 2026-12-22: unconfirmed, check in game that day. [reported] Source: ibtimes.sg 2026-12-18
+  Still nothing as of 2026-12-23: Newswire has announced no holiday content for Leonida, no report the 12-22 event happened, last patch
+  2026-12-08 added no content. Stop waiting; post existing batches. [reported] Sources: gtaboom.com (2026-12-20), techloy.com 2026-12-09
+- Radio ads went viral at launch too: Brownie Points (a "white guilt" service) and Peekhole (OnlyFans parody) spread on TikTok
+  (e.g. @blau). Our source is TV only. Cutting a radio ad over our own driving footage may also pass the originality test better than a
+  TV re-upload. [reported: moments] [hypothesis: format] Source: yahoo.com (Indy100) 2026-11-19
 - The GTA 6 launch wave is over: on 2026-12-15 every GTA 6 topic Virlo tracks was steady or fading, and the top 10 GTA 6 videos
   were all posted Nov 8-19. Hooks cannot lean on launch hype. Aim them at people who never sat through the in-game TV
   ("Rockstar hid a full telenovela inside GTA 6"). [reported: trend data] [hypothesis: hook angle]

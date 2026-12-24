@@ -1,5 +1,43 @@
 # Research log (newest first)
 
+## 2026-12-23: scheduled research run
+Checked: GTA VI holiday event claim for 12-22, GTA VI patches, Instagram changes since 12-21, enforcement, viral TV/radio moments,
+growth tactics, Trial Reels, Content Rewards campaigns, schedulers, subtitle translation tools. 13 searches. performance.csv still empty:
+no Reel posted, 14 days after batch 1. Batch 1 hooks are unchanged (label hooks).
+What changed for us:
+- GTA VI holiday: nothing. gtaboom (12-20/21) says Rockstar Newswire has announced no holiday content for Leonida; the only seasonal
+  change remains the Thanksgiving WKTT radio ad. No report that the @Cravingchaoss 12-22 "Winter Snow & Holiday Event" happened. Last
+  patch is still 12-08 (fixes only, no content; techloy 12-09). Stop waiting for fresh footage: post the batches we have.
+- Instagram: no change since 12-18. keywordseverywhere tracker (updated 12-19) has no newer entry. No ranking, originality or Trial
+  Reels change found.
+- Enforcement: nothing new. Latest Take-Two actions remain leaks, old-map videos, PC ports, AI fakes.
+- Radio ads were among the most-shared launch moments: Brownie Points ("white guilt" service) and Peekhole (OnlyFans parody), posted on
+  TikTok (e.g. @blau). (yahoo/Indy, 2026-11-19, no view counts). Our recording is TV only, so we have none of this.
+- Campaigns: unchanged. Content Rewards page (modified 12-17): every GTA 6 campaign needs a song, a streamer (ArthurTV, TikTok, $1.50/1K)
+  or a creator. None for TV clips.
+- Tools: llm-subtrans (to test, see TOOLS.md). Choppity scheduler: pricing not on the page, not evaluated further; native schedulers stay.
+- Rechecked and skipped (old or already logged): OMR static-meme-video hack (2022), AI-slop GTA 6 views (games.gg 2026-07-27),
+  socialmediatoday aggregator expansion (2026-04-30, already in PLAYBOOK), cut.pro telenovela article (2026-11-23, already in PLAYBOOK).
+
+Ready hooks for posts 1-7 (discovery or fact, replaces label hooks; check each against the clip before rendering; render.py draws one
+112pt hook, so keep line 1 short and put the fact in the caption line 1 if it does not fit):
+1. psa_furries: "GTA 6 has a TV channel that bans furries"
+2. mm_cliffhanger: "Rockstar hid a 40-minute telenovela in GTA 6" (cut.pro 2026-11-23, citing Polygon)
+3. hospital_iguana: "Florida iguanas really freeze and fall from trees" (general knowledge, fact bank 12-09)
+4. tyrone_ai: "Inverse ranked this GTA 6's best TV show" (inverse.com 2026-12-04)
+5. ad_buckme: "GTA 6's TV ads roast real apps" (assume the BuckMe ad is already posted unaltered on Shorts)
+6. dr_nosedeaf: "That's J.B. Smoove voicing GTA 6's doctor" (inverse.com 2026-12-04; confirm this clip is his show first)
+7. mm_seventeen: "This telenovela is inside GTA 6. In Spanish. With subs."
+
+Proposed experiments (Dec 23-30):
+1. Post 1/day for 7 days starting today with the hooks above, psa_furries first. Measure median views_48h of posts 1-7 and shares_48h
+   per 1K views_48h vs the 5.6 bar; log day-4 views in notes.
+2. Telenovela vs ads: posts 2 and 7 are Megamundo, the rest ads/PSAs/shows. Measure follows_48h per 1K views_48h, Megamundo vs rest.
+   If Megamundo is 1.5x or more, make every third post a telenovela clip.
+3. Radio source test (cheap, only if Joshua plays this week): record 20-30 min of in-game radio while driving, cut the Brownie Points or
+   Peekhole ad over our own driving footage. Our own gameplay plus ad audio is closer to original than a straight TV re-up. Measure
+   views_48h and reach_nonfollowers_48h vs median of posts 1-7.
+
 ## 2026-12-21: scheduled research run
 Checked: Instagram changes since 12-18, GTA VI holiday content, enforcement, Virlo trend data, GTA 6 paid campaigns, competitor TV-clip
 posts, share/hook data, ad-splitting tools. 12 searches. performance.csv still empty: no Reel posted, 12 days after batch 1. Batch 1
