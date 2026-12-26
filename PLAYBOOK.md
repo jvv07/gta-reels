@@ -1,4 +1,4 @@
-# Playbook v1.8 (2026-12-23)
+# Playbook v1.9 (2026-12-25)
 
 Tags: [verified] = official source, [consensus] = repeated across clipper guides, [hypothesis] = untested idea.
 Our own numbers override everything here once we have them.
@@ -93,13 +93,18 @@ Our own numbers override everything here once we have them.
   GTA 6 "Winter Snow & Holiday Event" on 2026-12-22: unconfirmed, check in game that day. [reported] Source: ibtimes.sg 2026-12-18
   Still nothing as of 2026-12-23: Newswire has announced no holiday content for Leonida, no report the 12-22 event happened, last patch
   2026-12-08 added no content. Stop waiting; post existing batches. [reported] Sources: gtaboom.com (2026-12-20), techloy.com 2026-12-09
+  Closed 2026-12-25: still no holiday TV, radio or event as of 12-21; only festive item is a decorated house in Key Lento. [reported]
+  Source: theclick.gg/gta-6-christmas-update (2026-12-21)
 - Radio ads went viral at launch too: Brownie Points (a "white guilt" service) and Peekhole (OnlyFans parody) spread on TikTok
   (e.g. @blau). Our source is TV only. Cutting a radio ad over our own driving footage may also pass the originality test better than a
   TV re-upload. [reported: moments] [hypothesis: format] Source: yahoo.com (Indy100) 2026-11-19
 - The GTA 6 launch wave is over: on 2026-12-15 every GTA 6 topic Virlo tracks was steady or fading, and the top 10 GTA 6 videos
   were all posted Nov 8-19. Hooks cannot lean on launch hype. Aim them at people who never sat through the in-game TV
   ("Rockstar hid a full telenovela inside GTA 6"). [reported: trend data] [hypothesis: hook angle]
-  Source: virlo.ai/trending/gta-6-memes (read 2026-12-16; unchanged in data to 2026-12-20, read 2026-12-21)
+  Source: virlo.ai/trending/gta-6-memes (read 2026-12-16; unchanged in data to 2026-12-24, read 2026-12-25)
+- Right Wing is the TV show critics single out: Gigantum calls it the one show worth watching ("both hilarious and insightful"),
+  Inverse ranked The Tyrone Show best. Use these as borrowed-authority hooks. [reported] Sources: gigantum.net (2026-11-26),
+  inverse.com 2026-12-04
 - Competing TV clips exist on YouTube Shorts with discovery titles ("GTA 6 has its own TV, and it's unhinged", "Insane GTA 6 in-game
   BuckMe Commercial"). Assume any ad we post is already out there unaltered; our fact text is what separates it. [reported: titles
   only, view counts unread] Source: web search 2026-12-21
@@ -114,6 +119,9 @@ Our own numbers override everything here once we have them.
   tests after 200, not before. [reported] Source: superprofile.bio/guides/instagram-trial-reels, citing IG Help, 2026-10-30
 - Linked Reels were set for removal 2026-10-28: each part of a series must stand alone, with the number in the hook.
   [reported] Source: geekout.mattnavarra.com/instagram-updates (read 2026-12-09)
+- "Your Algorithm": viewers add or drop topics for Reels, Explore and feed (feed since June 2026). Keep one topic (GTA 6) and name it
+  in hook or caption. [verified: feature] [hypothesis: naming the topic helps matching] Sources: about.instagram.com/blog/announcements/
+  reels-algorithm-control, metricool.com (modified 2026-09-08)
 - Max 5 hashtags per post (cap since 2025-12-18). [verified] Source: keywordseverywhere IG change tracker
 - No banned-word list; "link in bio" in a caption does not limit reach (Mosseri on Threads, 2026-12-18). [verified]
   Source: keywordseverywhere.com/news/instagram-algorithm-updates (updated 2026-12-19)
@@ -121,6 +129,9 @@ Our own numbers override everything here once we have them.
   [verified]
 - 2-3/day after ramp, spaced several hours apart; test 6-9pm local first. [consensus] Source: autoclip.dev 2026-11-20
 - Instagram API: Creator/Business account, 50 API posts per rolling 24h (irrelevant at our volume). [verified]
+- Reels insights API: views, reach, shares, saved, ig_reels_avg_watch_time, reels_skip_rate, likes, comments per Reel. No follows and no
+  non-follower split per Reel: fill follows_48h and reach_nonfollowers_48h by hand from the app. [verified] Source:
+  developers.facebook.com/docs/instagram-platform/reference/instagram-media/insights (read 2026-12-25)
 - Plan: batch of clips + captions, scheduled via Meta Business Suite or Graph API. [plan]
 - TikTok carries most GTA 6 short-video views: 19 of the 22 top GTA 6 videos tracked were TikTok, 3 IG Reels. Cross-post every
   clip to TikTok and YouTube Shorts from the clean render. [reported] Source: virlo.ai/trending/gta-6-memes (read 2026-12-11)
@@ -162,6 +173,8 @@ Our own numbers override everything here once we have them.
 - As of 2026-12-12: 31 GTA 6 campaigns open on Content Rewards, $0.30-$2.00 per 1K (median $1.00), ~$49.7K budget left; named ones are
   streamer clip campaigns, mostly TikTok only. Still none for TV clips. [reported] Source: contentrewards.com/blog/game-awards-2026-clipping
   (modified 2026-12-15)
+  Update 2026-12-17: only 6 still listed open, all song, streamer or creator tied; many pools closed (Kai Cenat, Dylan Page, KreekCraft).
+  [reported] Source: contentrewards.com/articles/gta-6-clipping (2026-12-17)
 - Rockstar's tolerance covers non-commercial use only, so a paid clip carries more takedown exposure than a page post.
   [reported] Source: voidmob.com/blog/gta-6-clipping (2026-11-22)
 

@@ -1,5 +1,39 @@
 # Research log (newest first)
 
+## 2026-12-25: scheduled research run
+Checked: Instagram changes since 12-23, Trial Reels, "Your Algorithm" topic controls, GTA VI holiday content and patches, enforcement,
+Virlo trend data, GTA 6 page growth, in-game TV coverage, Content Rewards campaigns, clipper guides, Reels insights API. 12 searches.
+performance.csv still empty: no Reel posted, 16 days after batch 1.
+What changed for us:
+- Pipeline: the 7 hooks from 12-23 are now in clips_batch1.json / clips_batch2.json (psa_furries, mm_cliffhanger, hospital_iguana,
+  tyrone_ai, ad_buckme, dr_nosedeaf, mm_seventeen). dr_nosedeaf is "The Doctor Will See You Now", the J.B. Smoove show (12-09 entry), so
+  that hook is safe. Re-render only these 7 (render.py takes clip ids after the 4 paths). Old label hooks are in git history.
+- Instagram: no change since 12-18. metricool news page is dated 12-18 with no newer entry. The 20/day Trial Reels cap that turns up in
+  search is a 2025 test, irrelevant at our volume. "Your Algorithm" (viewers add or drop topics across Reels, Explore and feed; feed since
+  June 2026) rewards a single clear topic: keep every post GTA 6 and say "GTA 6" in hook or caption. (about.instagram.com, metricool 2026-09-08)
+- GTA VI: no holiday content in story mode as of 12-21; no patch after 12-08 reported. Only festive item is the decorated house on Sunset
+  Drive, Key Lento (not TV). (theclick.gg 2026-12-21) Holiday watch closed.
+- Enforcement: nothing new. Take-Two actions remain leaks, old-map videos and AI fakes.
+- Trend: Virlo data to 12-24, all GTA 6 topics steady or fading, no December video in the top 10. New top entries: @gta_6.2026 25.3M and
+  @gameforensics 21.4M (TikTok, Nov 12 and 19). Top Reel still @dyllieshorts 19.5M.
+- Content: Gigantum (2026-11-26) calls Right Wing the one in-game TV show worth watching ("both hilarious and insightful"). We have three
+  Right Wing clips (rw_72cents, rw_riddle, rw_border). Use it as a hook source.
+- Campaigns: Content Rewards (updated 12-17) lists 6 open GTA 6 campaigns, all song, streamer or creator tied; many closed or out of budget
+  (Kai Cenat, Dylan Page, KreekCraft pools). Still none for TV clips.
+- Tools: Instagram Graph API Reels insights gives views, reach, shares, saved, ig_reels_avg_watch_time, reels_skip_rate per Reel. Follows and
+  non-follower reach are not available per Reel, so those columns stay manual. A small script could fill the rest of performance.csv at
+  48h and 7d. Worth it after ~10 posts (see TOOLS.md).
+- Rechecked and skipped: organicgrowth.io GTA 6 guide (11-18, generic), autoclip.dev scoring page (updated 12-04, nothing new),
+  socialmediaexaminer 12-15 (carousels, Edits storage; nothing for clip pages).
+
+Proposed experiments (Dec 25 to Jan 1):
+1. Post 1/day for 7 days starting today with the new hooks, psa_furries first, then the 12-23 order. Measure median views_48h of posts 1-7
+   and shares_48h per 1K views_48h vs the 5.6 bar; log day-4 views in notes.
+2. Right Wing triple (days 8-10): rw_72cents, rw_riddle, rw_border as standalone numbered posts, hook "Critics call this GTA 6's best TV
+   show #1/2/3". Measure follows_48h per 1K views_48h vs median of posts 1-7. If 1.5x or more, Right Wing becomes a weekly slot.
+3. Pinned channel poll on every post: "Funniest GTA 6 channel: Weazel, Megamundo or Visit Leonida?" Measure comments per post and which
+   channel wins after 7 posts; weight the next batch toward the winner.
+
 ## 2026-12-23: scheduled research run
 Checked: GTA VI holiday event claim for 12-22, GTA VI patches, Instagram changes since 12-21, enforcement, viral TV/radio moments,
 growth tactics, Trial Reels, Content Rewards campaigns, schedulers, subtitle translation tools. 13 searches. performance.csv still empty:
