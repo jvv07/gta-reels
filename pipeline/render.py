@@ -13,7 +13,7 @@ W, H = 1080, 1920
 FG_W = 1242                       # 1.15x zoom of the 16:9 frame, cropped back to 1080 wide
 FG_H = int(FG_W * 9 / 16) // 2 * 2
 FG_Y = 560
-FONT_DIR = "/usr/share/fonts/truetype/google-fonts/ofl"
+FONT_DIR = os.environ.get("FONT_DIR", "/usr/share/fonts/truetype/google-fonts/ofl")
 
 
 def load(analysis):

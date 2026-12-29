@@ -1,0 +1,60 @@
+name: Render clips (post-ready MP4s)
+# Renders chosen clips from clips_batch1.json + clips_batch2.json with pipeline/render.py on GitHub's servers.
+# Download: open the finished run, scroll to Artifacts, click "reels". Each MP4 comes with its caption in captions.txt.
+on:
+  workflow_dispatch:
+    inputs:
+      clip_ids:
+        description: Space-separated clip ids (empty = all clips)
+        required: false
+        default: psa_furries mm_cliffhanger hospital_iguana tyrone_ai ad_buckme dr_nosedeaf mm_seventeen
+      source_tag: {description: Release holding the source parts, required: true, default: source-1}
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env: {GH_TOKEN: "${{ github.token }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch source, analysis, tools
+        run: |
+          gh release download "${{ inputs.source_tag }}" -R "${{ github.repository }}" -p "*.part*"
+          cat $(ls *.part* | sort) > source.mp4 && rm *.part*
+          mkdir -p analysis
+          gh release download analysis-1 -R "${{ github.repository }}" -D analysis -p "*.json"
+          gh release download analysis-es -R "${{ github.repository }}" -D analysis -p "*.json"
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          mkdir -p fonts
+          curl -fsSL -o fonts/Anton-Regular.ttf https://raw.githubusercontent.com/google/fonts/main/ofl/anton/Anton-Regular.ttf
+          curl -fsSL -o fonts/ArchivoBlack-Regular.ttf https://raw.githubusercontent.com/google/fonts/main/ofl/archivoblack/ArchivoBlack-Regular.ttf
+      - name: Render
+        env:
+          FONT_DIR: ${{ github.workspace }}/fonts
+          IDS: ${{ inputs.clip_ids }}
+        run: |
+          python3 - <<'PY'
+          import json
+          clips = json.load(open("pipeline/clips_batch1.json")) + json.load(open("pipeline/clips_batch2.json"))
+          json.dump(clips, open("all_clips.json", "w"), ensure_ascii=False)
+          PY
+          mkdir -p out
+          python3 pipeline/render.py source.mp4 analysis all_clips.json out $IDS | tee out/render_log.jsonl
+          python3 - <<'PY'
+          import json, os
+          ids = os.environ["IDS"].split()
+          clips = {c["id"]: c for c in json.load(open("all_clips.json"))}
+          order = ids or list(clips)
+          with open("out/captions.txt", "w") as f:
+              for n, i in enumerate(order, 1):
+                  c = clips[i]
+                  f.write(f"#{n} {i}.mp4\nHOOK (burned in): {c['hook']}\nCAPTION: {c['caption']}\n\n")
+          PY
+          rm -f out/*.ass
+          ls -la out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reels
+          path: out/
+          retention-days: 30
