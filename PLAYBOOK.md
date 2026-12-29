@@ -1,4 +1,4 @@
-# Playbook v1.9 (2026-12-25)
+# Playbook v2.0 (2026-12-28)
 
 Tags: [verified] = official source, [consensus] = repeated across clipper guides, [hypothesis] = untested idea.
 Our own numbers override everything here once we have them.
@@ -28,6 +28,8 @@ Our own numbers override everything here once we have them.
 - Therefore every clip needs on-screen text that tells the viewer something the clip does not (a fact, a real-world
   reference, a joke). Captions, English subs, zoom and re-cuts stay for watchability but do not protect reach.
   [verified: subs do not count] [hypothesis: fact/joke text is enough. Compilations are not addressed by Instagram]
+- Real-Florida angle has mainstream pull (CNN syndicated "How GTA VI's Vice City stacks up to the real Florida", 2026-11-19): fact
+  hooks that tie a clip to a real Florida law or event are the default. [reported] Source: keyt.com 2026-11-19
 - Fact hooks beat label hooks: "Florida iguanas really freeze and fall from trees" adds information, "GTA 6 gun
   safety PSA" only describes. Fact bank in research/LOG.md 2026-12-09. [hypothesis, test now]
 - Check Account Status in the IG app weekly for recommendation-eligibility flags.
@@ -133,6 +135,13 @@ Our own numbers override everything here once we have them.
   non-follower split per Reel: fill follows_48h and reach_nonfollowers_48h by hand from the app. [verified] Source:
   developers.facebook.com/docs/instagram-platform/reference/instagram-media/insights (read 2026-12-25)
 - Plan: batch of clips + captions, scheduled via Meta Business Suite or Graph API. [plan]
+- Getting files: Actions tab > "Render clips (post-ready MP4s)" > Run workflow (clip ids, default posts 1-7) > download artifact "reels"
+  (MP4s + captions.txt). No Claude session needed. [verified: our pipeline, 2026-12-28]
+- Trial Reels via API: trial_params.graduation_strategy MANUAL or SS_PERFORMANCE (auto-shares to followers if it performs). Once past 200
+  followers, post 2 hooks of the same clip as trials and let the winner graduate. [reported, vendor quoting Meta docs] Source:
+  blotato.com/blog/instagram-trial-reels-api (2026-12-02)
+- Per platform: Reels = pick for shareability, TikTok = hook shock, Shorts = search phrase in the title. Render from source, never
+  re-upload another platform's export. [consensus, vendor] Source: openclip.app/guides/clipping-on-instagram-reels (2026-11-30)
 - TikTok carries most GTA 6 short-video views: 19 of the 22 top GTA 6 videos tracked were TikTok, 3 IG Reels. Cross-post every
   clip to TikTok and YouTube Shorts from the clean render. [reported] Source: virlo.ai/trending/gta-6-memes (read 2026-12-11)
 - TikTok: For You feed excludes "unoriginal or reused material without anything new" (not deleted, just not recommended). Same rule as

@@ -1,5 +1,44 @@
 # Research log (newest first)
 
+## 2026-12-28: scheduled research run
+Checked: Instagram changes since 12-25 (metricool, Palverse Dec roundup), GTA VI patches, Take-Two enforcement, Virlo trend data, viral
+GTA 6 clips, clip-page growth guides, Content Rewards campaigns, Trial Reels in the Graph API, GitHub schedulers and insights tools.
+12 searches. performance.csv still empty: no Reel posted, 19 days after batch 1. Four runs in a row proposed "post 1/day" and nothing
+went out. Root cause found: finished MP4s only ever existed inside ephemeral Claude sessions (12-09 note), so Joshua had nothing to post.
+What changed for us:
+- Pipeline fix (this run): new workflow .github/workflows/render-clips.yml renders any clip ids from both batch files on GitHub's servers
+  and returns the MP4s plus captions.txt as a downloadable Actions artifact (30 days). Default ids = posts 1-7. Run 52428309762 rendered
+  posts 1-7 in ~4 min (lengths 25-45s), artifact "reels" 79 MB, expires 2027-01-28. Frames not viewed from here (artifact host blocked
+  for this session): Joshua checks the hook text on the first file. render.py FONT_DIR is now an env override. Re-render anything later from the Actions tab, no session needed.
+- Repo is public, and Releases hold the full GTA VI TV recording (source-1). Take-Two has sent GitHub DMCAs before (PC ports, 12-01/12-03),
+  so a public 2GB recording is an easy target. Setting the repo private keeps every workflow working (2,000 free Actions min/month; a
+  7-clip render is ~10-15 min).
+- Instagram: nothing new since 12-18. metricool page still dated 12-18; Palverse December roundup lists nothing after 12-18 (Edits
+  copyright check, Edits for iPad, AI label enforcement, all early Dec).
+- Trial Reels via API: the official publishing API takes trial_params.graduation_strategy = MANUAL or SS_PERFORMANCE (auto-graduates if it
+  performs well). Added Dec 2025. Same 200-follower bar. Lets us A/B two hooks of one clip without manual app work once we pass 200.
+  (blotato.com 2026-12-02, quoting Meta docs; not verified against Meta directly)
+- GTA VI: no patch after 12-08 (01.003.001, bug fixes only, no TV or radio). (rockstarintel) No new TV content to record.
+- Enforcement: nothing new. Latest Take-Two actions still leaks, old-map videos, PC ports, AI fakes.
+- Trend: Virlo data to 12-25, every GTA 6 topic steady or fading; 1 December video in the top 10 (@legends6k, TikTok, 5.7M, Dec 1).
+  Top Reel @juliantaytm 11.8M. No in-game TV content in any list. Mainstream angle still alive: CNN syndicated "How GTA VI's Vice City
+  stacks up to the real Florida" (keyt.com 2026-11-19), supports real-Florida fact hooks.
+- Clip guide (openclip.app, updated 2026-11-30): render a separate file per platform from source, never re-upload one platform's export;
+  pick Reels clips for shareability, TikTok for hook shock, Shorts for searchability; check reach split at 24h, 72h, 7d. Our clean render
+  already satisfies the first rule.
+- Campaigns: nothing new for TV clips on Content Rewards.
+- Tools: see TOOLS.md (ig-publisher, instagram-reels-autopublisher, instazap, Instagram-Insights-Collector). None readable this run
+  (outside GitHub scope); native schedulers stay.
+- Skipped: socialmediatoday "Reels performance tips" (2024 test), gamesradar UGC monetization rumor (2026-04-10, no clip program).
+
+Proposed experiments (Dec 29 to Jan 4):
+1. Post the 7 renders from the render-clips run, scheduled in one sitting in Meta Business Suite, one per day at 7pm Toronto from 12-29,
+   psa_furries first. Measure median views_48h of posts 1-7 and shares_48h per 1K views_48h vs the 5.6 bar; day-4 views in notes.
+2. Platform split: same 7 files to YouTube Shorts with search-phrase titles ("GTA 6 furry PSA", "GTA 6 telenovela") and to TikTok with the
+   hook as caption. Measure views_48h median per platform after 7 posts; the winner gets the second daily slot in week 2.
+3. Pinned side-taking comment on posts 1, 3, 5, 7 only (e.g. "Worse than real Florida laws? Yes or no"), none on 2, 4, 6. Measure
+   comments and shares per 1K views_48h, pinned vs not.
+
 ## 2026-12-25: scheduled research run
 Checked: Instagram changes since 12-23, Trial Reels, "Your Algorithm" topic controls, GTA VI holiday content and patches, enforcement,
 Virlo trend data, GTA 6 page growth, in-game TV coverage, Content Rewards campaigns, clipper guides, Reels insights API. 12 searches.
