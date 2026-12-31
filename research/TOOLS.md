@@ -26,6 +26,7 @@
 | zappurenfuro/instazap (GitHub, no license stated, 1 star, 2026-12-21) | Self-hosted Reel publisher with Trial Reels, planner, scheduler | No | No clear license, 1 star. Useful only as proof Trial Reels work via API (trial_params). Listing only, 2026-12-28 |
 | SharjeelNafees/Instagram-Insights-Collector (GitHub, 0 stars, 2025-09) | Reels insights to CSV/JSON, manual or Graph API | No | Stale, unlicensed. Our ~40-line script or Lebmont8's is simpler. Listing only, 2026-12-28 |
 | render-clips.yml (ours, GitHub Actions) | Renders chosen clips on GitHub's servers, returns MP4s + captions.txt as artifact | Use | Built 2026-12-28. Removes the need for a Claude session to get post-ready files. |
+| Meta AI translations (native, free) | Per-Reel AI translation/dub EN, ES, HI, PT, optional review, views by language | To test | Toggle at publish in the IG app. Test on English ads/PSAs only (experiment 2026-12-30). Docs only, 2026-12-30 |
 | OpusClip (paid) | Hosted clipper | Not now | $29/mo Pro covers 3h; tuned for talking heads |
 
 Open: find what GTA/gaming clip pages and r/clipping actually use for auto-posting to Instagram.

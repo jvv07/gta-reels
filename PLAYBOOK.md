@@ -1,4 +1,4 @@
-# Playbook v2.0 (2026-12-28)
+# Playbook v2.1 (2026-12-30)
 
 Tags: [verified] = official source, [consensus] = repeated across clipper guides, [hypothesis] = untested idea.
 Our own numbers override everything here once we have them.
@@ -77,6 +77,8 @@ Our own numbers override everything here once we have them.
 - Decision rules: judge on the median of the last 10 posts, not the best one. 3 above median in a row = post a 4th of that shape
   within 24h. A format below median 5 times = drop it for 2 weeks. Flat median after 21 days = change the angle, not the volume.
   [consensus, vendor source] Source: findclout.com/aura-farm/how-to-grow-a-gta-meme-page (2026-11-20)
+- Series rule: a format at 2x the page's average shares over 3 posts gets a fixed name and layout as a series; under 0.5x over 3 gets
+  dropped. Week 1 can test up to 3 formats. [consensus, vendor source] Source: findclout.com/aura-farm/how-to-grow-a-gaming-meme-page (2026-11-20)
 - Lead TV moment: the anti-furry content is the most-covered in-game TV moment of launch (TV PSA "Furry activity of any kind is
   illegal in the state of Leonida", an "Anti-Furry Association" message, plus a linked encounter where cops surround a man in a fox
   suit, "Chase", whom the player can free). Covered by Kotaku, Newsweek, Vice, Dexerto, PinkNews; Japanese artists remixed the
@@ -144,9 +146,15 @@ Our own numbers override everything here once we have them.
   re-upload another platform's export. [consensus, vendor] Source: openclip.app/guides/clipping-on-instagram-reels (2026-11-30)
 - TikTok carries most GTA 6 short-video views: 19 of the 22 top GTA 6 videos tracked were TikTok, 3 IG Reels. Cross-post every
   clip to TikTok and YouTube Shorts from the clean render. [reported] Source: virlo.ai/trending/gta-6-memes (read 2026-12-11)
+  GTA 6 creator posts in launch window: 12.7% engagement on TikTok vs 4.7% on Instagram. [reported] Source: influencers.club/research/gta-6
+  (modified 2026-11-30)
 - TikTok: For You feed excludes "unoriginal or reused material without anything new" (not deleted, just not recommended). Same rule as
   Instagram in effect: the fact/joke text must be on the TikTok upload too. YouTube's reused-content rule hits monetization, not
   reach. [reported, quoting platform pages] Source: cut.pro/en/blog/reposts-dont-pay-x-meta-youtube-2026 (2026-10-03)
+- Meta AI translations: any public IG account can turn on AI translation per Reel before publishing (English, Spanish, Hindi,
+  Portuguese), with optional review; labeled as Meta AI translated; shown to viewers in their preferred language; views split by
+  language. [verified] Source: creators.facebook.com/blog/meta-ai-translations (read 2026-12-30). Use on English ads/PSAs to reach
+  Spanish/Portuguese viewers; not on Megamundo. Watch the US audience share (campaigns want >=40% US). [hypothesis, test week 1]
 - Collaborators can be added to a Reel after it is live (Edit, Tag people), up to 5. Once accepted, it shows on their profile and to
   their followers. So invite only on Reels that already beat our median at 48h. [reported] Source: skedsocial.com (updated
   2026-10-09, citing IG Help Center)

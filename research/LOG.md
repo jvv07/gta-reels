@@ -1,5 +1,39 @@
 # Research log (newest first)
 
+## 2026-12-30: scheduled research run
+Checked: Instagram changes since 12-28 (metricool, postd.ai Dec roundup, gainapp), GTA VI patches, Take-Two enforcement, viral TV moments,
+gaming meme page growth guides, clipper Reels guides, Content Rewards campaigns, Meta AI translations for Reels, GTA 6 account growth data,
+GitHub insights tools. 12 searches. performance.csv still empty: no Reel posted, 21 days after batch 1. The 12-28 render artifact "reels"
+(posts 1-7, 79 MB) is still unexpired (until 2027-01-28); artifact host still blocked for this session, so frames not viewed. Repo still public.
+What changed for us:
+- Instagram: nothing new since 12-18. metricool page still dated 12-18; postd.ai December roundup (12-02) lists nothing after 11-27.
+- Meta AI translations (new to us, not new on IG): every public Instagram account can turn on AI translation per Reel before publishing,
+  English, Spanish, Hindi, Portuguese, optional review step, labeled "translated with Meta AI", shown to viewers in their preferred language,
+  views broken down by language. (creators.facebook.com/blog/meta-ai-translations, read 12-30; latest dated update 2025-10-09) This is a
+  free reach lever for our English ads/PSAs into the Spanish and Portuguese GTA audience. Cost: it dubs the voices, and non-US views lower
+  the US share that theme-page campaigns want (>=40%). Test it, do not default it.
+- GTA VI: no patch after 12-08 (third title update, fixes only, no TV or radio). (tweaktown) Nothing new to record.
+- Enforcement: nothing new. Latest Take-Two actions still leaks, old-map videos, AI fakes.
+- Trend data: GTA 6 creator posts in launch window (11-12 to 11-26) averaged 12.7% engagement on TikTok vs 4.7% on Instagram; Rockstar's
+  own posts were 43.5M of 40.2B views, so creators carry the conversation. (influencers.club/research/gta-6, modified 11-30) Supports
+  cross-posting to TikTok from day 1.
+- Growth guides: FindClout gaming meme page guide (11-20): week 1 = 14 posts over 3 formats, rank by shares and saves, drop the weakest,
+  then name the best format as a fixed series; a format at 2x page average shares over 3 tests becomes a series, under 0.5x gets dropped.
+  Matches our decision rules; added the 2x/0.5x line. clipspeed (2026-04-01): share every Reel to Stories with a poll sticker, carousel
+  follow-up after a strong Reel. Weak vendor source, not added.
+- Campaigns: Content Rewards (still dated 12-17) unchanged: song, streamer (Lauren Hamden, ArthurTV $1.50/1K, Lacy pool) and creator
+  campaigns only. 310babii (NPC memes, closest fit) is paused. Page states in-game TV clips are not allowed. Nothing for us.
+- Tools: no new GitHub insights tool found; search returns only paid Apify scrapers. Lebmont8 / our own ~40-line script remain the plan.
+- Skipped: OMR static-meme hack (2022, logged), buffer/hootsuite generic Reels tips, notebookcheck Rockstar-follows story (promo rumor).
+
+Proposed experiments (Jan 1 to Jan 7):
+1. Post the 7 renders, 1/day at 7pm Toronto from Jan 1, psa_furries first, scheduled in one Meta Business Suite sitting. Measure median
+   views_48h and shares per 1K views_48h vs the 5.6 bar; day-4 views in notes.
+2. AI translation split: turn on Meta AI translation (Spanish, review on) for posts 1, 4, 5 (psa_furries, tyrone_ai, ad_buckme); leave
+   off on 3 and 6 (English) and on 2 and 7 (Megamundo, already Spanish). Measure views_48h of translated vs untranslated English posts and
+   the Spanish share from the language breakdown. Keep it on if translated posts reach 1.3x or more and the US share stays at 40% or more.
+3. Carry over from 12-28: same 7 files to TikTok and YouTube Shorts (search-phrase titles), and pinned side-taking comment on odd posts only.
+
 ## 2026-12-28: scheduled research run
 Checked: Instagram changes since 12-25 (metricool, Palverse Dec roundup), GTA VI patches, Take-Two enforcement, Virlo trend data, viral
 GTA 6 clips, clip-page growth guides, Content Rewards campaigns, Trial Reels in the Graph API, GitHub schedulers and insights tools.
