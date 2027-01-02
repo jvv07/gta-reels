@@ -1,5 +1,45 @@
 # Research log (newest first)
 
+## 2027-01-01: scheduled research run
+Checked: Mosseri year-end statements, Instagram updates since 12-18 (alpinereach, napoleoncat/socialbee/postd listings), GTA VI patches,
+Take-Two enforcement, GTA 6 viral-clip trackers (naise.ai, Virlo "everyone plays GTA 6 except me"), clip-page growth guides, GTA 6
+campaign board, Instagram MCP servers. 11 searches/fetches. performance.csv still empty: no Reel posted, 23 days after batch 1. Render
+artifact "reels" (posts 1-7) still valid until 2027-01-28. Repo still public.
+What changed for us:
+- Instagram: nothing new. No update after 12-10 (Edits Cloud/Plus) on alpinereach (checked 12-15); Mosseri's only year-end item found is
+  Semafor's "What we got wrong" (12-29), about AI predictions, nothing on Reels or originality. His 2025 memo (authenticity, fingerprint real
+  media) is already reflected in our rules.
+- GTA VI: still no patch after 12-08 (fixes only). No new TV or radio. Nothing to record.
+- Enforcement: nothing new. Latest Take-Two actions still leaks, old-map videos, PC ports, AI fakes.
+- Trends: naise.ai GTA 6 tracker finds no new viral GTA 6 posts in 30 days; top posts are streamer reactions (@houseofhighlights via
+  Kai Cenat) and gameplay. Virlo archived "In this town everyone plays GTA 6 except me" (TikTok audio by grunklyxd, 62.9M views over 337
+  videos, 1 post/week now): dead, and its premise is not playing the game. Skip. No in-game TV clip in any tracker: TV is still an open lane.
+- Growth guide, new (FindClout "How to scale a clip page to 100k", 2026-12-26): 7-10 Reels/week on one format, under 4 is too few, over 15
+  cannibalizes; 2 of every 10 posts are recuts of clips that lost viewers in the first seconds; median of last 10 under 5,000 views = format
+  not working yet; in their data 87% of views came from Thursday to Monday posts, Friday best, Tuesday worst (one football-season slice);
+  comments weigh more than likes. Added to PLAYBOOK as consensus/vendor. Their repost-fingerprint numbers (crop >20%, rotate >5 deg, flip,
+  speed change, 5s+ title screen "break" matching; 10+ flagged reposts in 30 days) are unsourced vendor claims: logged here only, not used.
+  Instagram says speed changes do not count as a material edit.
+- Campaigns: OpenClip board (checked 2027-01-01): 20 GTA 6 campaigns open (18 Content Rewards, 2 Clipster), $0.30-$2.00 per 1K, $24,040
+  left. All music, edit, streamer or brand. Still none for in-game TV clips.
+- Tools: two official-Graph-API Instagram MCP servers can publish Reels and read per-post insights (adelaidasofia-instagram-mcp, MIT, v0.1.2
+  June 2026; drashrafsaiyed-cyber/instagram-mcp, MIT, 2 stars). Same blocker as everything else: Meta developer app + token. See TOOLS.md.
+- Pipeline read: the bottleneck is not research or files, it is the manual posting step. Five runs in a row proposed posting and nothing went
+  out. An unattended poster (GitHub Actions + official Graph API, media served from a public release URL, token as repo secret) would post
+  1/day and fill performance.csv with no session and no app time. One-time cost for Joshua: create the Meta developer app and token (~30 min).
+  Proposed below, not built.
+- Skipped: autoclip.dev scoring page (updated 12-04, nothing new), openclip GTA 6 guide rules (unchanged), luminaclippers/3rdandlamar
+  originality explainers (restate the April policy).
+
+Proposed experiments (Jan 2 to Jan 8):
+1. Start posting Sat Jan 2, 7pm Toronto, 1/day, psa_furries first (files in the "reels" artifact, captions.txt included), scheduled in one
+   Meta Business Suite sitting. Keep the 12-30 translation split (Spanish Meta AI translation on posts 1, 4, 5). Measure median views_48h and
+   shares per 1K vs the 5.6 bar. Day test for free: posts 4 and 5 land Tue/Wed, the other 5 Thu-Mon; compare views_48h.
+2. Recut slot from week 2: the post with the lowest avg_watch_s at 48h gets a new first-second hook in its clip JSON, re-rendered via
+   render-clips, reposted 7 days later. Measure recut views_48h vs original. Keep the slot if recuts beat the original 2 times out of 3.
+3. Unattended posting: if Joshua makes the Meta developer app + long-lived token and adds it as a repo secret, I build a daily Actions poster
+   + insights filler. Measure: 7 of 7 scheduled posts go out without him, and 48h/7d metric columns fill themselves.
+
 ## 2026-12-30: scheduled research run
 Checked: Instagram changes since 12-28 (metricool, postd.ai Dec roundup, gainapp), GTA VI patches, Take-Two enforcement, viral TV moments,
 gaming meme page growth guides, clipper Reels guides, Content Rewards campaigns, Meta AI translations for Reels, GTA 6 account growth data,

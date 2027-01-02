@@ -1,4 +1,4 @@
-# Playbook v2.1 (2026-12-30)
+# Playbook v2.2 (2027-01-01)
 
 Tags: [verified] = official source, [consensus] = repeated across clipper guides, [hypothesis] = untested idea.
 Our own numbers override everything here once we have them.
@@ -171,6 +171,12 @@ Our own numbers override everything here once we have them.
 - New clip page: judge after 30 posts in one format; most views arrive in the first 4 days, so log 24h and day 4; reply to every
   comment in the first hour; pin a comment that asks a question or takes a side; keep on-screen text out of the bottom fifth.
   [consensus, vendor source] Source: findclout.com/aura-farm/how-to-get-views-on-a-new-clip-page (2026-11-20)
+- Scaling a clip page: 7-10 Reels/week on one stable format (under 4 = too few, over 15 = posts compete with each other); from week 5,
+  2 of every 10 posts are recuts of clips that lost viewers in the first seconds, with a new first-second hook; median of the last 10 under
+  5,000 views = format not working yet; weigh comments above likes. [consensus, vendor source] Source: findclout.com/aura-farm/
+  how-to-scale-a-clip-page-to-100k-followers (2026-12-26)
+- Posting days: in one FindClout data slice 87% of views came from Thursday to Monday posts, Friday best, Tuesday worst. Sports data, not
+  gaming: test with our own Tue/Wed posts before skipping days. [reported, vendor, weak fit] Same source.
 - New accounts often get a test boost around post 4-5 (20-100K views), then drop to 1-5K. Do not change format on that drop alone.
   [reported: forum opinion] Source: blackhatworld.com thread 21281523 (Jun to Oct 2026)
 - Instagram Features (limited test since 2026-10-26): horizontal video up to 90 min plus up to 8 linked Reels. Not for us: a full
@@ -192,6 +198,8 @@ Our own numbers override everything here once we have them.
   (modified 2026-12-15)
   Update 2026-12-17: only 6 still listed open, all song, streamer or creator tied; many pools closed (Kai Cenat, Dylan Page, KreekCraft).
   [reported] Source: contentrewards.com/articles/gta-6-clipping (2026-12-17)
+  Update 2027-01-01: 20 open (18 Content Rewards, 2 Clipster), $0.30-$2.00 per 1K, $24,040 left; all music, edit, streamer or brand.
+  None for in-game TV. [reported] Source: openclip.app/clipping/gta-6-clipping (checked 2027-01-01)
 - Rockstar's tolerance covers non-commercial use only, so a paid clip carries more takedown exposure than a page post.
   [reported] Source: voidmob.com/blog/gta-6-clipping (2026-11-22)
 
